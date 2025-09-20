@@ -1,0 +1,11 @@
+---
+library: false
+warnOnImplicitThis: true
+name: codeql/suite-helpers
+version: 1.0.31
+buildMetadata:
+  sha: ce9c8e6e9fd41ef0967b13849bb6ae2183caf9ad
+  cliVersion: 2.23.1
+dependencies: {}
+groups:
+ - shared

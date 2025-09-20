@@ -1,0 +1,19 @@
+---
+library: false
+warnOnImplicitThis: true
+name: codeql/javascript-queries
+version: 2.1.0
+buildMetadata:
+  sha: ce9c8e6e9fd41ef0967b13849bb6ae2183caf9ad
+  cliVersion: 2.23.1
+dependencies:
+  codeql/javascript-all: 2.6.11
+  codeql/suite-helpers: 1.0.31
+  codeql/typos: 1.0.31
+  codeql/util: 2.0.18
+suites: codeql-suites
+extractor: javascript
+groups:
+ - javascript
+ - queries
+defaultSuiteFile: codeql-suites/javascript-code-scanning.qls

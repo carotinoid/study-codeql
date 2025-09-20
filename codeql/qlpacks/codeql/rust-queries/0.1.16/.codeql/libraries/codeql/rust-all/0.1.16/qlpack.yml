@@ -1,0 +1,26 @@
+---
+library: true
+warnOnImplicitThis: true
+name: codeql/rust-all
+version: 0.1.16
+buildMetadata:
+  sha: ce9c8e6e9fd41ef0967b13849bb6ae2183caf9ad
+  cliVersion: 2.23.1
+dependencies:
+  codeql/concepts: 0.0.5
+  codeql/controlflow: 2.0.15
+  codeql/dataflow: 2.0.15
+  codeql/mad: 1.0.31
+  codeql/regex: 1.0.31
+  codeql/ssa: 2.0.7
+  codeql/threat-models: 1.0.31
+  codeql/tutorial: 1.0.31
+  codeql/typeinference: 0.0.12
+  codeql/util: 2.0.18
+dbscheme: rust.dbscheme
+extractor: rust
+upgrades: upgrades
+groups:
+ - rust
+dataExtensions:
+ - /**/*.model.yml

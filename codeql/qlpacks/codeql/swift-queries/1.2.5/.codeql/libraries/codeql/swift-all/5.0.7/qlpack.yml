@@ -1,0 +1,22 @@
+---
+library: true
+warnOnImplicitThis: true
+name: codeql/swift-all
+version: 5.0.7
+buildMetadata:
+  sha: ce9c8e6e9fd41ef0967b13849bb6ae2183caf9ad
+  cliVersion: 2.23.1
+dependencies:
+  codeql/concepts: 0.0.5
+  codeql/controlflow: 2.0.15
+  codeql/dataflow: 2.0.15
+  codeql/mad: 1.0.31
+  codeql/regex: 1.0.31
+  codeql/ssa: 2.0.7
+  codeql/tutorial: 1.0.31
+  codeql/util: 2.0.18
+dbscheme: swift.dbscheme
+extractor: swift
+upgrades: upgrades
+groups:
+ - swift

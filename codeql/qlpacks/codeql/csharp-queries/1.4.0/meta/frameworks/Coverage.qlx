@@ -1,0 +1,27 @@
+ #      Precompiled CodeQL query
+---
+format:
+- 202308110
+creator: 2.23.1
+name: Coverage.ql
+dbscheme: 66044cfa5bbf2ecfabd06ead25e91db2bdd79764
+stages:
+- offset: 1
+results:
+  '#select':
+    resultArranger: 5"namespace"s"pkgs"i"kind"s"part"s"n"i
+inputsDigest: 801462211995206942107e73cbe4b24b
+metadata:
+  name: Framework coverage
+  description: |-
+    The number of API endpoints covered by MaD models sorted by
+                  package and source-, sink-, and summary-kind.
+  kind: table
+  id: cs/meta/framework-coverage
+
+---
+...
+dQLXst:20231115xÚåVKnÛ0Ýëj´¶È¡%;vÜ¤6 HÑ…LK´M[¦RJœ^¢«®{…\¤‹n{„ž¢CYIì´šHST‹'j†ä¼y~ŽŒšê‘®ïoI6D—J	MN3=#FÌç©hÄY"ÖÚ×cQœÇ3Sae>N•åâ£›	×yã¸Z
+ã¹_M»ô“u7?ð)ñkg*‡šWöõÞ<MIè3?¨	UîÚI^ðQš©
+¡OÉÎbÙx‰VÛVFfÊøÇiºñZMWñ¹0ÈZ¸ÅY.\SíÛTv×È±âE©…+…+U^îLªÄÍuv"W8lÎ“~‚=Õì5I£UMixËYYÜ$+u,®‡©âìÜ)—›£•ó9×gËp¨“P\aÉhÒ>=ø*§ª—ó°‘W;t»Z¤â„«bïÂOÀ±$¶‚‘c(Œ£)øprŠQ±x3"_÷¿|£P¹™õ¿ ¹#¹°Žï”ŽDå§´œ>´ÁŸ}þÉ1“LÊ¸i¦ÆøZgsÉò&a^€ÒÍÐÎ‡óÀæ34Ù‹?„þáè<ÌPN3©"=1ïRjs£ï1K3Ê¬Œ><G¦tE,,ÆŸHÆ\eJÆ<Ý»¯IÐÎÈS
+1Ò}DûÓ\œŒ42¶]ÙÆe£ùX`‰lô€Ö‚"€Ý2_Ï‰•WØ”€ªö¡iµ¼Ï¼ÑˆDÑ›)ÝèÐf¶Ú›^7’X¨[ºNŸ±·vÖÛÐGf¡i!°ZhYh[Ø´Ð©:S7z€”0£8+Ui®ÆÂÖ«jë—Ì£`„„.—Ò4<üÈí£Vd—ÌÈgÚ}àuk¥;ÞV%uOÂJÝ{%õý´¶CqöÈgÎthF&@¡Ã½*šÎt§·f­î6Ö¾¬Ù—·tÔØ5²ÊlåpÉgcSßb¸.\åzOã¸ðìÖ}æ<£õ·óä¢ý½Ì

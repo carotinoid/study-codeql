@@ -1,0 +1,12 @@
+---
+library: true
+warnOnImplicitThis: true
+name: codeql/controlflow
+version: 2.0.15
+buildMetadata:
+  sha: ce9c8e6e9fd41ef0967b13849bb6ae2183caf9ad
+  cliVersion: 2.23.1
+dependencies:
+  codeql/util: 2.0.18
+groups:
+ - shared

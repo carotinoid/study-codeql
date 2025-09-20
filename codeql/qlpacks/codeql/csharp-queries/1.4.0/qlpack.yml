@@ -1,0 +1,18 @@
+---
+library: false
+warnOnImplicitThis: true
+name: codeql/csharp-queries
+version: 1.4.0
+buildMetadata:
+  sha: ce9c8e6e9fd41ef0967b13849bb6ae2183caf9ad
+  cliVersion: 2.23.1
+dependencies:
+  codeql/csharp-all: 5.2.4
+  codeql/suite-helpers: 1.0.31
+  codeql/util: 2.0.18
+suites: codeql-suites
+extractor: csharp
+groups:
+ - csharp
+ - queries
+defaultSuiteFile: codeql-suites/csharp-code-scanning.qls

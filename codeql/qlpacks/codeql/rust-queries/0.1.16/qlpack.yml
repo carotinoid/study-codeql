@@ -1,0 +1,18 @@
+---
+library: false
+warnOnImplicitThis: true
+name: codeql/rust-queries
+version: 0.1.16
+buildMetadata:
+  sha: ce9c8e6e9fd41ef0967b13849bb6ae2183caf9ad
+  cliVersion: 2.23.1
+dependencies:
+  codeql/rust-all: 0.1.16
+  codeql/suite-helpers: 1.0.31
+  codeql/util: 2.0.18
+suites: codeql-suites
+extractor: rust
+groups:
+ - rust
+ - queries
+defaultSuiteFile: codeql-suites/rust-code-scanning.qls

@@ -1,0 +1,26 @@
+---
+library: true
+warnOnImplicitThis: true
+name: codeql/python-all
+version: 4.0.15
+buildMetadata:
+  sha: ce9c8e6e9fd41ef0967b13849bb6ae2183caf9ad
+  cliVersion: 2.23.1
+dependencies:
+  codeql/concepts: 0.0.5
+  codeql/dataflow: 2.0.15
+  codeql/mad: 1.0.31
+  codeql/regex: 1.0.31
+  codeql/threat-models: 1.0.31
+  codeql/tutorial: 1.0.31
+  codeql/util: 2.0.18
+  codeql/xml: 1.0.31
+  codeql/yaml: 1.0.31
+dbscheme: semmlecode.python.dbscheme
+extractor: python
+upgrades: upgrades
+groups:
+ - python
+dataExtensions:
+ - semmle/python/frameworks/**/*.model.yml
+ - ext/*.model.yml

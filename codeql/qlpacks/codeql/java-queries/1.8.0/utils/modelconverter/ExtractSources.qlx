@@ -1,0 +1,30 @@
+ #      Precompiled CodeQL query
+---
+format:
+- 202308110
+creator: 2.23.1
+name: ExtractSources.ql
+dbscheme: 9f6026c400996c13842974b24f076a486ad1f69c
+stages:
+- offset: 1
+results:
+  '#select':
+    resultArranger: 9"package"s"type"s"subtypes"b"name"s"signature"s"ext"s"output"s"kind"s"provenance"s
+    sortFields:
+    - 0
+    - 1
+    - 3
+    - 4
+    - 6
+    - 7
+inputsDigest: c971a7fa8331f4ea9457af6f0ca7cb64
+metadata:
+  name: Extract MaD source model rows.
+  description: This extracts the Models as data source model rows.
+  id: java/utils/modelconverter/generate-data-extensions-source
+overlayVersion: 4
+
+---
+...
+dQLXst:20231115xÚİ“Ïj1Æïûª÷ì•d;Ù­)-ğ!äĞK¡2ÖmÅZi­?N\hß Ç¾G_¥T¨$§e}$”Ò=ìÎÌ7ˆß|š}ïÜÒåG’ªÑéÚ 5Zzgì–:ì:…caZ<‰=Ø5zÚƒØºüÎåçÊïd|{ïZ‰®ú$û*zTéP¤¼j*F«IÉ¥…\ö‚R´®êØwDÉb–hVÊÜQ©=ZŠ^ÜƒËXM±vÒhWí”Õü|J(¬‘øCÄ…eú:¢¡‹™\kğÁ"Á{OLğ}ğd+uKzkö¨A$´‹–8¬À«È¡ŠgtebúÒ_¾ş\°ÿÎß¡­ÙÌïßø«É3¹9<|>xK9+ùË31kšU¹ŒöaÂNÜe¡Ãx=m±™°•«ë=Z‡Ôv¡òÕ‹Û8úLpå£è®\aÙüÃ›ÏÍÍã²Çöæcáã“éìì¼nŠ–-øôã?±ÁKåh—æFGSã°iá,ÿ.ÏšşßÑœ×ğdCK‡
+…/Á¡xÍòâÅ/okØB

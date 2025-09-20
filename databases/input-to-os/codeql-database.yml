@@ -1,0 +1,12 @@
+---
+sourceLocationPrefix: /config/workspace/codeql/input-to-os
+baselineLinesOfCode: 19
+unicodeNewlines: false
+columnKind: utf32
+primaryLanguage: python
+creationMetadata:
+  cliVersion: 2.23.1
+  creationTime: 2025-09-20T07:22:28.415006952Z
+overlayBaseDatabase: false
+overlayDatabase: false
+finalised: true

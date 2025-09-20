@@ -1,0 +1,30 @@
+ #      Precompiled CodeQL query
+---
+format:
+- 202308110
+creator: 2.23.1
+name: ExtractSinks.ql
+dbscheme: 9f6026c400996c13842974b24f076a486ad1f69c
+stages:
+- offset: 1
+results:
+  '#select':
+    resultArranger: 9"package"s"type"s"subtypes"b"name"s"signature"s"ext"s"input"s"kind"s"provenance"s
+    sortFields:
+    - 0
+    - 1
+    - 3
+    - 4
+    - 6
+    - 7
+inputsDigest: 3ec05aa47f199ca5394e469ff3bd08aa
+metadata:
+  name: Extract MaD sink model rows.
+  description: This extracts the Models as data sink model rows.
+  id: java/utils/modelconverter/generate-data-extensions-sink
+overlayVersion: 4
+
+---
+...
+dQLXst:20231115xÚÝSÁj1½ïW¨Þ³w$ÛõS$àCÈ¡—B)xV;¶kµkIëÄ…öúýþJ?¨PINƒ}+4”R¤™yÃèÍÓès•KK±¢À¦mloYxhí5¦¡lk:³=Ú5yèPn]ÚSx§‡)òËÞã‡»ž¬"W|T]‘ŠQ8A³‚CñiUYLñÓ\ÔÊ¢yG*	LÔèq¥ÛPÆ“5¨áúñhÜ„h´S­qÅNëÁ¥˜ŽY$ŠkbþÐs}OÇ6ÁSkƒ¾·ÄèÑ3eºÞ³­25ël»'ƒFk°^Ô!Ólo	m‡Uk%]¡#øþùËÿïÄ=Õ4)ùí«x3z)OkÏçÏÂ‚à¹¨ätR•ã¼
+ÚfýˆŸIËÿÞý…‡©³ÍˆO@­îöd5bÚµN.ïÏ˜ÁË0ËƒÚmd–Y>ùi¶\S˜1ôT/?dŽs1O^OËYVó…?ü'†²÷J;hb?²5AÑÐjœ3‹Ò¿Æ;˜‹rù§ZæŽ4IŸÇëÙò³W?vÑæ

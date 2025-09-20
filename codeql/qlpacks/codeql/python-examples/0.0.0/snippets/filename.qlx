@@ -1,0 +1,23 @@
+ #      Precompiled CodeQL query
+---
+format:
+- 202308110
+creator: 2.23.1
+name: filename.ql
+dbscheme: 5af903da088e3746aa283700a43a779302453523
+stages:
+- filename: 3dde97v5sjmig9n9lghklfcha8e.bytes.qlx
+- offset: 1
+results:
+  '#select':
+    resultArranger: 1"f"ei11
+inputsDigest: bdc332ae68de13d51b1bcd487f37d9b7
+metadata:
+  id: py/examples/filename
+  name: File with given name
+  description: Finds files called `spam.py`
+  tags: file
+
+---
+...
+dQLXst:20231115xÚÕSÝnÓ0¾ÏS˜†‹í¢ñ_Ò¦M T´J !*®7qVwÎÏlG°½HÜð${ †ã6P:i7 KV|Žóï|çóòµÒrym¬Ã²¢©,g"ËÞŠKùÜgl(’xZë8ËM×»³,{Õ6N¨FšÈvZ¹—kÛêÞÉwÂm0Ke;#K$…¢h„7m-±é¸?¶æ[Y×ZŽ‹¶”GßN˜ép'ŠK»Ûwá+=ÞE~ÆÝµÛ´ÍX~uü¢ÕE;Üý|'IGCV«µFA|ôNiÌàMBY¢+­GŸ“Ù¹²¨Æ!…vâ€&Pä/	9‹Ÿ¥I0Ÿÿƒ4Ãu¡5Ž½@ÉÀÉ§£}2*×¶ØÈZŽn¿RÎ‘*Q#j‰*¯Î¾Orûí(ÓêRXF	”J¢ˆÞ~Oè—%‚>‰ß¨ßØcD^|¸mU³2Ë¢¹íDÄsE·„²8Ø’„Æ'sDöÓ­Ã£šþôÞ¿ÁäPc§d—áº‚Èø·É¹¹áÀ`Ž8ð¦l2á…ˆ=Þ–¤”0€¥ Þ@ÊHÛk‡‡Ë	%+ËV60„å~@Æ9Í3²_9N(ã§j³¹EôÏµVÅr?ÛxþÙÜ6ªë¤³Ø·î­ïz”Q6\÷uW$S¿ìf÷ÖWÝþ |wá¶ÙÔ{B<U-!ÃOšYgTsC+³SmsšÓ çdKf”Pˆéo¿=%L‰€‰û ÝEyž³ Ÿ’=—Ö‚í*T…®]îÑ«°7…VÂÓwáU/ÍupF†sðä…Ž

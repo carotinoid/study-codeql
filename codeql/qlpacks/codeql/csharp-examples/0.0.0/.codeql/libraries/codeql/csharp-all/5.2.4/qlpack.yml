@@ -1,0 +1,25 @@
+---
+library: true
+warnOnImplicitThis: true
+name: codeql/csharp-all
+version: 5.2.4
+buildMetadata:
+  sha: ce9c8e6e9fd41ef0967b13849bb6ae2183caf9ad
+  cliVersion: 2.23.1
+dependencies:
+  codeql/controlflow: 2.0.15
+  codeql/dataflow: 2.0.15
+  codeql/mad: 1.0.31
+  codeql/ssa: 2.0.7
+  codeql/threat-models: 1.0.31
+  codeql/tutorial: 1.0.31
+  codeql/util: 2.0.18
+  codeql/xml: 1.0.31
+dbscheme: semmlecode.csharp.dbscheme
+extractor: csharp
+upgrades: upgrades
+groups:
+ - csharp
+dataExtensions:
+ - ext/*.model.yml
+ - ext/generated/*.model.yml

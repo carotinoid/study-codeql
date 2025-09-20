@@ -1,0 +1,12 @@
+---
+library: false
+warnOnImplicitThis: true
+name: codeql/csharp-examples
+buildMetadata:
+  sha: ce9c8e6e9fd41ef0967b13849bb6ae2183caf9ad
+  cliVersion: 2.23.1
+dependencies:
+  codeql/csharp-all: 5.2.4
+groups:
+ - csharp
+ - examples

@@ -1,0 +1,37 @@
+ #      Precompiled CodeQL query
+---
+format:
+- 202308110
+creator: 2.23.1
+name: FLinesOfCode.ql
+dbscheme: b3da71c3ac204b557c86e9d9c26012360bdbdccb
+stages:
+- filename: 506eba1fsoqh826fdrhn5ui0lvc.bytes.qlx
+- offset: 1
+results:
+  '#select':
+    resultArranger: 2"f"ei11"n"i
+    sortFields:
+    - -2
+inputsDigest: a2470a078b71ead1c2d8b5dcdb06710f
+metadata:
+  name: Lines of code in files
+  description: |-
+    Measures the number of lines of code in each file, ignoring lines that
+                  contain only comments or whitespace.
+  kind: metric
+  treemap.warnOn: highValues
+  metricType: file
+  metricAggregate: avg sum max
+  id: go/lines-of-code-in-files
+  tags: maintainability
+
+---
+...
+dQLXst:20231115xÚÕUOoãD¿ûS˜šC{¨ýží¤IØmÚ,
+êvWM+!J&ö¸™t»Ú½ .°¬ qXN!à‰¯ƒø,¼»MZºœ`Éöûó{~oÞdôHH>ºR%O8Á»¬×{ÌÎùmQNù!Ã`§×.òªÜíõö³EÉÄ‚®Ê¥(ûS•ÉªäOY9ó|'*/xlóHØ®»áÍ²”{Eµ ïã¬8÷OSÉ·£,æ·¾KVœñÒËYt®ÌÓ¨/ä¶Ñ\ÛgÙöEÅÁ•ûLä®	YÛ¼•ÉC7t[žÛ¤˜ÌèEU
+éù.¸Ø¹¥Z‘á^H¹ñE«Û¶Ë™PvÎŠÒ¶¡ä2àDÜ‡vÐAk0àÿc.È“Ié…nà†$¸ñTE3žòå7ˆÏmëæù‚Ú/í(KSúŸY•+êLpÙ.,¿EX~ªÏÅâ¢ä—å5¬hÿŸ¿¾Ï=æ‘\s{ù
+7~™ª!–ß#|r§ÐDpkSÝs„D;,XÊÉDC¼¶¼@˜¯,™Œy±–þOÄïîKŸuu\ãùÂO6—Ü°£ãUéXÒQæKSÝ|"ô·±êTþ+Âô&‘Š²œ¯Uñâ—÷U¡r­¹ýø
+®T™–+®~@xy‡«ò*ç$²ôš|E‚“óîÚ·éëš¦˜¬xÃ²ä¤½Le¿,q¢¡_5P3þ:I#ÔþAÿ¤¿†ÝŸ±«‘Ÿcëäš÷ê,EQ¤ÛQd!ª©ÑX4{<\‡œ45j˜h`¦§[%®ƒºs=è:×³¦:ÚðD\ièéñpq¤,õ¬!î^“¯‹ ×˜{oùûôG6õ¶ŒÁaÄÎ<‹q1£»¨[ì‰=°>jcçÆ3Ú(pˆ¾U…0BÔW*%ëõèÄ=5Ô;¬a€­Ž5oEŸžÂbÒç]x»6—ð0ÍåÚUì„]è†¶©¥Ž|ªï	7ÛõV°®WIÿÎMF5û«¢7¹¸)SØW•,ëzûª<"
+]šÔþLÈØÃ›ë>‘ÅÁ4q¦Ibm¾~Ã7´šñÿÀÎ-ªõËî'	Z–
+a¬ÆÂ* ˜lOhº¾Åàè¥`e9ËÈhÓ{É:èÌáõ¸ËÄ-Ü/TøXsèÓÐRÖÒ~-½_K#U>T-ÐAÞA ÈÇ»:ÅÞÂC(¡ä8V”ÝŸèSÛó¼	NzPÿ&»‰~°…t.fe»Áò¾¨ûlF|ëdiAÏùôøÐƒ›)ït¦!ïFuCCÄÿ~ÎyYˆHyõÊ“d_ŸÏ¹±‡þasêÿE_Ûôm’™Ò+¥W`1ƒî¿&;˜l.2ÚüB,ÎˆHŠ¦h¯X)²ÅÖ„–>€9Ðuá‡ W/&¾Ž“TU<4ZŸ¦Hêp¢ÁúW#®” }LìÄ)³Q)qªBÚÛQôï•Ž&åÊÚ…F¶Þøª}œ'

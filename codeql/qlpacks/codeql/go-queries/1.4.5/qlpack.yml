@@ -1,0 +1,18 @@
+---
+library: false
+warnOnImplicitThis: true
+name: codeql/go-queries
+version: 1.4.5
+buildMetadata:
+  sha: ce9c8e6e9fd41ef0967b13849bb6ae2183caf9ad
+  cliVersion: 2.23.1
+dependencies:
+  codeql/go-all: 4.3.4
+  codeql/suite-helpers: 1.0.31
+  codeql/util: 2.0.18
+suites: codeql-suites
+extractor: go
+groups:
+ - go
+ - queries
+defaultSuiteFile: codeql-suites/go-code-scanning.qls

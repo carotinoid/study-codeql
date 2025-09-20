@@ -1,0 +1,21 @@
+---
+library: true
+warnOnImplicitThis: true
+name: codeql/actions-all
+version: 0.4.17
+buildMetadata:
+  sha: ce9c8e6e9fd41ef0967b13849bb6ae2183caf9ad
+  cliVersion: 2.23.1
+dependencies:
+  codeql/controlflow: 2.0.15
+  codeql/dataflow: 2.0.15
+  codeql/javascript-all: 2.6.11
+  codeql/util: 2.0.18
+  codeql/yaml: 1.0.31
+extractor: actions
+groups:
+ - actions
+dataExtensions:
+ - ext/manual/*.model.yml
+ - ext/generated/**/*.model.yml
+ - ext/config/*.yml

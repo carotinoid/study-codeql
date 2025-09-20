@@ -1,0 +1,18 @@
+---
+library: false
+warnOnImplicitThis: true
+name: codeql/cpp-queries
+version: 1.5.0
+buildMetadata:
+  sha: ce9c8e6e9fd41ef0967b13849bb6ae2183caf9ad
+  cliVersion: 2.23.1
+dependencies:
+  codeql/cpp-all: 5.6.0
+  codeql/suite-helpers: 1.0.31
+  codeql/util: 2.0.18
+suites: codeql-suites
+extractor: cpp
+groups:
+ - cpp
+ - queries
+defaultSuiteFile: codeql-suites/cpp-code-scanning.qls

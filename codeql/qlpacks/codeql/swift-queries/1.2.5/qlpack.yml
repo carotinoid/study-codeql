@@ -1,0 +1,18 @@
+---
+library: false
+warnOnImplicitThis: true
+name: codeql/swift-queries
+version: 1.2.5
+buildMetadata:
+  sha: ce9c8e6e9fd41ef0967b13849bb6ae2183caf9ad
+  cliVersion: 2.23.1
+dependencies:
+  codeql/suite-helpers: 1.0.31
+  codeql/swift-all: 5.0.7
+  codeql/util: 2.0.18
+suites: codeql-suites
+extractor: swift
+groups:
+ - swift
+ - queries
+defaultSuiteFile: codeql-suites/swift-code-scanning.qls
