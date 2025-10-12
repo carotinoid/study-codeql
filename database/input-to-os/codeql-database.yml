@@ -1,0 +1,12 @@
+---
+sourceLocationPrefix: /home/carotinoid/study-codeql/project/input-to-os
+baselineLinesOfCode: 27
+unicodeNewlines: false
+columnKind: utf32
+primaryLanguage: python
+creationMetadata:
+  cliVersion: 2.23.1
+  creationTime: 2025-10-12T16:51:43.865374826Z
+overlayBaseDatabase: false
+overlayDatabase: false
+finalised: true

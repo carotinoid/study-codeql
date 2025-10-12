@@ -1,0 +1,25 @@
+gh search repos "language:python,stars:>10000" --limit 1000 --json name,stargazersCount > repos.json
+
+
+codeql database create ./database/input-to-os --language=python --source-root ./project/input-to-os
+
+
+rm -rf ./database/input-to-os
+codeql database create ./database/input-to-os \
+  --language=python \
+  --source-root=./project/input-to-os
+
+codeql query run $QL_QUERY_DIR/tt.ql \
+  --database=./database/input-to-os \
+  > results/input-to-os-results.txt
+
+codeql query run $QL_QUERY_DIR/tt_ifstmt.ql \
+  --database=./database/input-to-os \
+  > results/input-to-os-results.txt
+
+https://github.com/ytdl-org/youtube-dl
+
+rm -rf ./database/youtube-dl
+codeql database create ./database/youtube-dl \
+  --language=python \
+  --source-root=./project/youtube-dl

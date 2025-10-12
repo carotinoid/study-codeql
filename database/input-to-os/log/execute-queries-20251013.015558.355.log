@@ -1,0 +1,1861 @@
+[2025-10-13 01:55:58] This is codeql execute queries -J-Xmx3351M --off-heap-ram=3815 --verbosity=progress --logdir=/home/carotinoid/study-codeql/database/input-to-os/log --evaluator-log-level=5 --warnings=show --qlconfig-file=/home/carotinoid/study-codeql/qlconfig.yml --dynamic-join-order-mode=none -- /home/carotinoid/study-codeql/database/input-to-os/db-python path:/home/carotinoid/study-codeql/codeql-repo/python/ql/src/tt_ifstmt.ql
+[2025-10-13 01:55:58] Calling plumbing command: codeql resolve queries --qlconfig-file=/home/carotinoid/study-codeql/qlconfig.yml --format=json -- path:/home/carotinoid/study-codeql/codeql-repo/python/ql/src/tt_ifstmt.ql
+[2025-10-13 01:55:58] [PROGRESS] resolve queries> Recording pack reference codeql/python-queries at /home/carotinoid/study-codeql/codeql-repo/python/ql/src.
+[2025-10-13 01:55:58] Plumbing command codeql resolve queries completed:
+                      [
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/src/tt_ifstmt.ql"
+                      ]
+[2025-10-13 01:55:58] Creating executor with 1 threads.
+[2025-10-13 01:55:58] Calling plumbing command: codeql resolve extensions --qlconfig-file=/home/carotinoid/study-codeql/qlconfig.yml --include-extension-row-locations path:/home/carotinoid/study-codeql/codeql-repo/python/ql/src/tt_ifstmt.ql
+[2025-10-13 01:55:58] Calling plumbing command: codeql resolve queries --qlconfig-file=/home/carotinoid/study-codeql/qlconfig.yml --allow-library-packs --format startingpacks -- path:/home/carotinoid/study-codeql/codeql-repo/python/ql/src/tt_ifstmt.ql
+[2025-10-13 01:55:58] [PROGRESS] resolve queries> Recording pack reference codeql/python-queries at /home/carotinoid/study-codeql/codeql-repo/python/ql/src.
+[2025-10-13 01:55:58] Plumbing command codeql resolve queries completed:
+                      [
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/src"
+                      ]
+[2025-10-13 01:55:58] Calling plumbing command: codeql resolve extensions-by-pack --qlconfig-file=/home/carotinoid/study-codeql/qlconfig.yml --include-extension-row-locations -- /home/carotinoid/study-codeql/codeql-repo/python/ql/src
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-queries: not <empty> [1.6.6-dev] {root: codeql/python-queries@1.6.6-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/python-queries: <empty> [1.6.6-dev] {codeql/python-queries: not <empty> [1.6.6-dev] {root: codeql/python-queries@1.6.6-dev}}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-queries: * [*], codeql/python-all: not * [*] {dependency: codeql/python-queries@* [*] requires codeql/python-all@4.0.16-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-queries: * [*], codeql/suite-helpers: not * [*] {dependency: codeql/python-queries@* [*] requires codeql/suite-helpers@1.0.32-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DECISION 1] codeql/python-queries: 1.6.6-dev
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/suite-helpers: * [*] {codeql/python-queries: * [*], codeql/suite-helpers: not * [*] {dependency: codeql/python-queries@* [*] requires codeql/suite-helpers@1.0.32-dev}}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/python-all: * [*] {codeql/python-queries: * [*], codeql/python-all: not * [*] {dependency: codeql/python-queries@* [*] requires codeql/python-all@4.0.16-dev}}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/concepts: not * [*] {dependency: codeql/python-all@* [*] requires codeql/concepts@0.0.6-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/dataflow: not * [*] {dependency: codeql/python-all@* [*] requires codeql/dataflow@2.0.16-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/mad: not * [*] {dependency: codeql/python-all@* [*] requires codeql/mad@1.0.32-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/regex: not * [*] {dependency: codeql/python-all@* [*] requires codeql/regex@1.0.32-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/threat-models: not * [*] {dependency: codeql/python-all@* [*] requires codeql/threat-models@1.0.32-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/tutorial: not * [*] {dependency: codeql/python-all@* [*] requires codeql/tutorial@1.0.32-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/util: not * [*] {dependency: codeql/python-all@* [*] requires codeql/util@2.0.19-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/xml: not * [*] {dependency: codeql/python-all@* [*] requires codeql/xml@1.0.32-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/yaml: not * [*] {dependency: codeql/python-all@* [*] requires codeql/yaml@1.0.32-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DECISION 2] codeql/python-all: 4.0.16-dev
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/yaml: * [*] {codeql/python-all: * [*], codeql/yaml: not * [*] {dependency: codeql/python-all@* [*] requires codeql/yaml@1.0.32-dev}}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/xml: * [*] {codeql/python-all: * [*], codeql/xml: not * [*] {dependency: codeql/python-all@* [*] requires codeql/xml@1.0.32-dev}}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/util: * [*] {codeql/python-all: * [*], codeql/util: not * [*] {dependency: codeql/python-all@* [*] requires codeql/util@2.0.19-dev}}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/tutorial: * [*] {codeql/python-all: * [*], codeql/tutorial: not * [*] {dependency: codeql/python-all@* [*] requires codeql/tutorial@1.0.32-dev}}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/threat-models: * [*] {codeql/python-all: * [*], codeql/threat-models: not * [*] {dependency: codeql/python-all@* [*] requires codeql/threat-models@1.0.32-dev}}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/regex: * [*] {codeql/python-all: * [*], codeql/regex: not * [*] {dependency: codeql/python-all@* [*] requires codeql/regex@1.0.32-dev}}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/mad: * [*] {codeql/python-all: * [*], codeql/mad: not * [*] {dependency: codeql/python-all@* [*] requires codeql/mad@1.0.32-dev}}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/dataflow: * [*] {codeql/python-all: * [*], codeql/dataflow: not * [*] {dependency: codeql/python-all@* [*] requires codeql/dataflow@2.0.16-dev}}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/concepts: * [*] {codeql/python-all: * [*], codeql/concepts: not * [*] {dependency: codeql/python-all@* [*] requires codeql/concepts@0.0.6-dev}}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/concepts: * [*], codeql/dataflow: not * [*] {dependency: codeql/concepts@* [*] requires codeql/dataflow@2.0.16-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/concepts: * [*], codeql/util: not * [*] {dependency: codeql/concepts@* [*] requires codeql/util@2.0.19-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DECISION 3] codeql/concepts: 0.0.6-dev
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/dataflow: * [*], codeql/controlflow: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/controlflow@2.0.16-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/dataflow: * [*], codeql/ssa: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/ssa@2.0.8-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/dataflow: * [*], codeql/typetracking: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/typetracking@2.0.16-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/dataflow: * [*], codeql/util: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/util@2.0.19-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DECISION 4] codeql/dataflow: 2.0.16-dev
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/typetracking: * [*] {codeql/dataflow: * [*], codeql/typetracking: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/typetracking@2.0.16-dev}}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/ssa: * [*] {codeql/dataflow: * [*], codeql/ssa: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/ssa@2.0.8-dev}}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DERIVATION] codeql/controlflow: * [*] {codeql/dataflow: * [*], codeql/controlflow: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/controlflow@2.0.16-dev}}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/controlflow: * [*], codeql/util: not * [*] {dependency: codeql/controlflow@* [*] requires codeql/util@2.0.19-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DECISION 5] codeql/controlflow: 2.0.16-dev
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/mad: * [*], codeql/dataflow: not * [*] {dependency: codeql/mad@* [*] requires codeql/dataflow@2.0.16-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/mad: * [*], codeql/util: not * [*] {dependency: codeql/mad@* [*] requires codeql/util@2.0.19-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DECISION 6] codeql/mad: 1.0.32-dev
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/regex: * [*], codeql/util: not * [*] {dependency: codeql/regex@* [*] requires codeql/util@2.0.19-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DECISION 7] codeql/regex: 1.0.32-dev
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/ssa: * [*], codeql/controlflow: not * [*] {dependency: codeql/ssa@* [*] requires codeql/controlflow@2.0.16-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/ssa: * [*], codeql/util: not * [*] {dependency: codeql/ssa@* [*] requires codeql/util@2.0.19-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DECISION 8] codeql/ssa: 2.0.8-dev
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DECISION 9] codeql/suite-helpers: 1.0.32-dev
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DECISION 10] codeql/threat-models: 1.0.32-dev
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DECISION 11] codeql/tutorial: 1.0.32-dev
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/typetracking: * [*], codeql/util: not * [*] {dependency: codeql/typetracking@* [*] requires codeql/util@2.0.19-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DECISION 12] codeql/typetracking: 2.0.16-dev
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DECISION 13] codeql/util: 2.0.19-dev
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [INCOMPATIBILITY] codeql/xml: * [*], codeql/util: not * [*] {dependency: codeql/xml@* [*] requires codeql/util@2.0.19-dev}
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DECISION 14] codeql/xml: 1.0.32-dev
+[2025-10-13 01:55:58] [SPAMMY] resolve extensions-by-pack> [DECISION 15] codeql/yaml: 1.0.32-dev
+[2025-10-13 01:55:58] [PROGRESS] resolve extensions-by-pack> Loading data extensions in /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/ext/default-threat-models-fixup.model.yml.
+[2025-10-13 01:55:58] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/threat-models:threatModelConfiguration: 1 tuples.
+[2025-10-13 01:55:58] Calling plumbing command: codeql generate extensible-predicate-metadata /home/carotinoid/study-codeql/codeql-repo/shared/threat-models
+[2025-10-13 01:55:58] Calling plumbing command: codeql pack packlist /home/carotinoid/study-codeql/codeql-repo/shared/threat-models --format=json
+[2025-10-13 01:55:58] Calling plumbing command: codeql resolve files --include=**/*.qll --include=**/*.dbscheme --include=**/*.dbscheme.stats --include=**/*.md --include=**/*.qls --include=**/*.qlref --include=**/*.yml --include=**/*.yaml --include=**/upgrade.properties --include=**/*.ql --include=!**/.* --include=!**/qlpack.auth.yml --include=!**/qlconfig.yml --include=!codeql-pack.lock.yml --include=!qlpack.lock.yml --include=!codeql-pack.release.yml --include=!change-notes --include=!**/*.qhelp --include=codeql-pack.yml --include=qlpack.yml --include=LICENSE --include=README.md --include=CHANGELOG.md --include=!**/*.qlx --include=ext/*.model.yml /home/carotinoid/study-codeql/codeql-repo/shared/threat-models --format=json
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/shared/threat-models...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/shared/threat-models/ext...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/shared/threat-models/codeql...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/shared/threat-models/codeql/threatmodels...
+[2025-10-13 01:55:58] Plumbing command codeql resolve files completed:
+                      [
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/threat-models/CHANGELOG.md",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/threat-models/codeql/threatmodels/ThreatModels.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/threat-models/ext/supported-threat-models.model.yml",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/threat-models/ext/threat-model-grouping.model.yml",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/threat-models/qlpack.yml"
+                      ]
+[2025-10-13 01:55:58] Plumbing command codeql pack packlist completed:
+                      {
+                        "paths" : [
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/threat-models/CHANGELOG.md",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/threat-models/codeql/threatmodels/ThreatModels.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/threat-models/ext/supported-threat-models.model.yml",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/threat-models/ext/threat-model-grouping.model.yml",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/threat-models/qlpack.yml"
+                        ]
+                      }
+[2025-10-13 01:55:58] Plumbing command codeql generate extensible-predicate-metadata completed:
+                      {
+                        "extensible_predicates" : [
+                          {
+                            "name" : "threatModelConfiguration",
+                            "parameters" : [
+                              {
+                                "name" : "kind",
+                                "type" : "string"
+                              },
+                              {
+                                "name" : "enable",
+                                "type" : "boolean"
+                              },
+                              {
+                                "name" : "priority",
+                                "type" : "int"
+                              }
+                            ],
+                            "has_origin" : false,
+                            "path" : "codeql/threatmodels/ThreatModels.qll",
+                            "start_line" : 26,
+                            "start_column" : 1,
+                            "end_line" : 26,
+                            "end_column" : 90
+                          },
+                          {
+                            "name" : "threatModelGrouping",
+                            "parameters" : [
+                              {
+                                "name" : "kind",
+                                "type" : "string"
+                              },
+                              {
+                                "name" : "group",
+                                "type" : "string"
+                              }
+                            ],
+                            "has_origin" : false,
+                            "path" : "codeql/threatmodels/ThreatModels.qll",
+                            "start_line" : 31,
+                            "start_column" : 1,
+                            "end_line" : 31,
+                            "end_column" : 77
+                          }
+                        ]
+                      }
+[2025-10-13 01:55:58] [PROGRESS] resolve extensions-by-pack> Loading data extensions in /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Asyncpg.model.yml.
+[2025-10-13 01:55:58] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:sinkModel: 5 tuples.
+[2025-10-13 01:55:58] Calling plumbing command: codeql generate extensible-predicate-metadata /home/carotinoid/study-codeql/codeql-repo/python/ql/lib
+[2025-10-13 01:55:58] Calling plumbing command: codeql pack packlist /home/carotinoid/study-codeql/codeql-repo/python/ql/lib --format=json
+[2025-10-13 01:55:58] Calling plumbing command: codeql resolve files --include=**/*.qll --include=**/*.dbscheme --include=**/*.dbscheme.stats --include=**/*.md --include=**/*.qls --include=**/*.qlref --include=**/*.yml --include=**/*.yaml --include=**/upgrade.properties --include=**/*.ql --include=!**/.* --include=!**/qlpack.auth.yml --include=!**/qlconfig.yml --include=!codeql-pack.lock.yml --include=!qlpack.lock.yml --include=!codeql-pack.release.yml --include=!change-notes --include=!**/*.qhelp --include=codeql-pack.yml --include=qlpack.yml --include=LICENSE --include=README.md --include=CHANGELOG.md --include=!**/*.qlx --include=semmle/python/frameworks/**/*.model.yml --include=ext/*.model.yml /home/carotinoid/study-codeql/codeql-repo/python/ql/lib --format=json
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/analysis...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/crypto...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/files...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/essa...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/regexp...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/regexp/internal...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/subclass-capture...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/internal...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/concepts...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/internal...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/old...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/pointsto...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/values...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/regexp...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/internal...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/xml...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/libraries...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/templates...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/filters...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dependencies...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/dataflow...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/ext...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/modeling...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/experimental...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/experimental/cryptography...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/experimental/cryptography/utils...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/experimental/cryptography/modules...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/experimental/cryptography/modules/stdlib...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/internal...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/ff5327c074ca235c6b2fa4ea9ed29f4c60aa46cb...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/503c0516fba2e5da9570f00eb34ef43025ecb8fb...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/0565f7466437d52e1dc64a3b930926ab2f60cd64...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/4f1806347d7fafe2f78508da01c01e5aff5f7cbb...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/62a30d37a729670a8cc3c67b4dad81f1983865f8...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/47e552c4357a04c5735355fad818630daee4a5ac...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/f635b392038a494915307f913657cd3058f9b476...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/728c6d65e61d808ae276013ebc15abc3a97aaef1...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/initial...
+[2025-10-13 01:55:58] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/0355ecf0ac589e66467a378e0e9d60f41ee4a757...
+[2025-10-13 01:55:58] Plumbing command codeql resolve files completed:
+                      [
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/CHANGELOG.md",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/Customizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/analysis/DefinitionTracking.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/analysis/IDEContextual.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/analysis/LocalDefinitions.ql",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/analysis/LocalReferences.ql",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/default.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/design.md",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/experimental/cryptography/Concepts.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/experimental/cryptography/CryptoAlgorithmNames.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/experimental/cryptography/CryptoArtifact.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/experimental/cryptography/modules/CryptographyModule.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/experimental/cryptography/modules/stdlib/HashlibModule.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/experimental/cryptography/modules/stdlib/HmacModule.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/experimental/cryptography/utils/CallCfgNodeWithTarget.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/experimental/cryptography/utils/Utils.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/ext/default-threat-models-fixup.model.yml",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/modeling/ModelEditor.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/modeling/Util.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/printAst.ql",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/python.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/qlpack.yml",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/crypto/Crypto.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/dataflow/SSA.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/files/FileSystem.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/ApiGraphs.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/AstExtended.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/AstGenerated.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Class.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Comment.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Comparisons.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Comprehensions.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Concepts.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Constants.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Exprs.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Files.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Flow.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Frameworks.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Function.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/GuardedControlFlow.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Import.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Keywords.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Metrics.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Module.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Operations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Patterns.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/PrintAst.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/SSA.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Scope.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/SelfAttribute.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/SpecialMethods.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Stmts.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/TestUtils.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Unit.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Variables.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Yaml.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/concepts/CryptoAlgorithms.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/Configuration.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/DataFlow.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/Files.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/Implementation.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/Legacy.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/StateTracking.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/TaintTracking.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/BarrierGuards.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/DataFlow.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/FlowSummary.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/Regexp.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/RemoteFlowSources.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/SensitiveDataSources.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/TaintTracking.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/TypeTracking.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/Attributes.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/Builtins.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/DataFlowDispatch.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/DataFlowImpl.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/DataFlowImplCommon.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/DataFlowImplSpecific.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/DataFlowPrivate.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/DataFlowPublic.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/DataFlowUtil.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/FlowSummaryImpl.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/ImportResolution.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/ImportStar.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/IterableUnpacking.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/LocalSources.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/MatchUnpacking.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/PrintNode.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/TaintTrackingImplSpecific.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/TaintTrackingPrivate.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/TaintTrackingPublic.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/TypeTrackingImpl.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/VariableCapture.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/old/Configuration.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/old/DataFlow.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/old/Files.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/old/Implementation.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/old/Legacy.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/old/StateTracking.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/old/TaintTracking.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dependencies/Dependencies.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dependencies/DependencyKind.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dependencies/TechInventory.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/essa/Definitions.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/essa/Essa.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/essa/SsaCompute.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/essa/SsaDefinitions.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/filters/GeneratedCode.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/filters/Tests.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Aioch.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Aiofile.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Aiofiles.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Aiohttp.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Aiomysql.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Aiopg.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Aiosqlite.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Airspeed.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Anyio.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Asyncpg.model.yml",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Asyncpg.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/BSon.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Baize.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Bottle.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/CassandraDriver.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Chameleon.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Cherrypy.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Chevron.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/ClickhouseDriver.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Cryptodome.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Cryptography.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Cx_Oracle.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Dill.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Django.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Fabric.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/FastApi.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Flask.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/FlaskAdmin.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/FlaskSqlAlchemy.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Genshi.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Gradio.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Hdbcli.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Httpx.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Idna.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Invoke.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Jinja2.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Jmespath.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Joblib.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/JsonPickle.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Ldap.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Ldap3.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Libtaxii.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Libxml2.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Lxml.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Mako.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/MarkupSafe.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Multidict.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/MySQLdb.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Mysql.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Numpy.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Opml.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Oracledb.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/PEP249.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Pandas.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Paramiko.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Peewee.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Pexpect.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Phoenixdb.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Psycopg.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Psycopg2.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/PyMongo.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/PyMySQL.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Pycurl.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Pydantic.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Pymssql.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Pyodbc.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Pyramid.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Requests.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/RestFramework.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Rsa.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/RuamelYaml.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Sanic.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/ServerLess.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Setuptools.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Simplejson.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/SqlAlchemy.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Starlette.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib.model.yml",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib/Urllib.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib/Urllib2.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Streamlit.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/TRender.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Toml.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Torch.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Tornado.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Twisted.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Ujson.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Urllib3.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Werkzeug.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Xmltodict.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Yaml.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Yarl.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/ModelsAsData.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/ApiGraphModels.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/ApiGraphModelsExtensions.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/ApiGraphModelsSpecific.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/empty.model.yml",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/subclass-capture/ALL.model.yml",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/internal/InstanceTaintStepsHelper.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/internal/PoorMansFunctionResolution.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/internal/SelfRefMixin.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/internal/SubclassFinder.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/internal/Awaited.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/internal/CachedStages.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/libraries/Zope.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/Callables.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/Classes.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/Constants.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/Descriptors.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/Instances.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/Modules.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/ObjectAPI.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/ObjectInternal.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/ObjectModel.md",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/Sequences.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/TObject.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/pointsto/Base.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/pointsto/CallGraph.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/pointsto/Context.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/pointsto/Filters.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/pointsto/Final.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/pointsto/MRO.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/pointsto/Overview.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/pointsto/PointsTo.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/pointsto/PointsToContext.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/regex.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/regexp/RegexTreeView.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/regexp/internal/ParseRegExp.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/regexp/internal/RegExpTracking.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/README.md",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/TaintTracking.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/CleartextLoggingCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/CleartextLoggingQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/CleartextStorageCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/CleartextStorageQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/CodeInjectionCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/CodeInjectionQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/CommandInjectionCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/CommandInjectionQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/CookieInjectionCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/CookieInjectionQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/ExceptionInfo.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/HttpHeaderInjectionCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/HttpHeaderInjectionQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/LdapInjectionCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/LdapInjectionQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/LogInjectionCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/LogInjectionQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/NoSqlInjectionCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/NoSqlInjectionQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/PamAuthorizationCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/PamAuthorizationQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/PathInjectionCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/PathInjectionQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/PolynomialReDoSCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/PolynomialReDoSQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/ReflectedXSSCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/ReflectedXssQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/RegexInjectionCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/RegexInjectionQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/ServerSideRequestForgeryCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/ServerSideRequestForgeryQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/SqlInjectionCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/SqlInjectionQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/StackTraceExposureCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/StackTraceExposureQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/TarSlipCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/TarSlipQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/TemplateInjectionCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/TemplateInjectionQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/UnsafeDeserializationCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/UnsafeDeserializationQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/UnsafeShellCommandConstructionCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/UnsafeShellCommandConstructionQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/UrlRedirectCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/UrlRedirectQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/WeakSensitiveDataHashingCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/WeakSensitiveDataHashingQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/XmlBombCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/XmlBombQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/XpathInjectionCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/XpathInjectionQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/XxeCustomizations.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/XxeQuery.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/internal/EncryptionKeySizes.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/regexp/HostnameRegex.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/strings.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/templates/PyxlTags.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/templates/Templates.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/Builtins.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/ClassObject.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/Descriptors.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/Exceptions.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/Extensions.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/FunctionObject.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/ImportTime.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/ModuleKind.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/ModuleObject.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/Object.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/Properties.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/Version.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/values/StringAttributes.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/xml/XML.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmlecode.python.dbscheme",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmlecode.python.dbscheme.stats",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/site.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/0355ecf0ac589e66467a378e0e9d60f41ee4a757/old.dbscheme",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/0355ecf0ac589e66467a378e0e9d60f41ee4a757/semmlecode.python.dbscheme",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/0355ecf0ac589e66467a378e0e9d60f41ee4a757/upgrade.properties",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/0565f7466437d52e1dc64a3b930926ab2f60cd64/old.dbscheme",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/0565f7466437d52e1dc64a3b930926ab2f60cd64/semmlecode.python.dbscheme",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/0565f7466437d52e1dc64a3b930926ab2f60cd64/upgrade.properties",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/47e552c4357a04c5735355fad818630daee4a5ac/old.dbscheme",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/47e552c4357a04c5735355fad818630daee4a5ac/semmlecode.python.dbscheme",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/47e552c4357a04c5735355fad818630daee4a5ac/upgrade.properties",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/4f1806347d7fafe2f78508da01c01e5aff5f7cbb/old.dbscheme",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/4f1806347d7fafe2f78508da01c01e5aff5f7cbb/semmlecode.python.dbscheme",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/4f1806347d7fafe2f78508da01c01e5aff5f7cbb/upgrade.properties",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/503c0516fba2e5da9570f00eb34ef43025ecb8fb/old.dbscheme",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/503c0516fba2e5da9570f00eb34ef43025ecb8fb/py_stmts.ql",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/503c0516fba2e5da9570f00eb34ef43025ecb8fb/semmlecode.python.dbscheme",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/503c0516fba2e5da9570f00eb34ef43025ecb8fb/upgrade.properties",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/62a30d37a729670a8cc3c67b4dad81f1983865f8/old.dbscheme",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/62a30d37a729670a8cc3c67b4dad81f1983865f8/semmlecode.python.dbscheme",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/62a30d37a729670a8cc3c67b4dad81f1983865f8/upgrade.properties",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/728c6d65e61d808ae276013ebc15abc3a97aaef1/old.dbscheme",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/728c6d65e61d808ae276013ebc15abc3a97aaef1/semmlecode.python.dbscheme",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/728c6d65e61d808ae276013ebc15abc3a97aaef1/upgrade.properties",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/f635b392038a494915307f913657cd3058f9b476/old.dbscheme",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/f635b392038a494915307f913657cd3058f9b476/py_exprs.ql",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/f635b392038a494915307f913657cd3058f9b476/semmlecode.python.dbscheme",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/f635b392038a494915307f913657cd3058f9b476/upgrade.properties",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/ff5327c074ca235c6b2fa4ea9ed29f4c60aa46cb/old.dbscheme",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/ff5327c074ca235c6b2fa4ea9ed29f4c60aa46cb/py_exprs.ql",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/ff5327c074ca235c6b2fa4ea9ed29f4c60aa46cb/py_stmts.ql",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/ff5327c074ca235c6b2fa4ea9ed29f4c60aa46cb/semmlecode.python.dbscheme",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/ff5327c074ca235c6b2fa4ea9ed29f4c60aa46cb/upgrade.properties",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/initial/semmlecode.python.dbscheme",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/InlineExpectationsTest.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/InlineExpectationsTestQuery.ql",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/VerifyApiGraphs.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/DataflowQueryTest.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/FlowTest.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/LocalFlowStepTest.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/MaximalFlowTest.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/NormalDataflowTest.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/NormalTaintTrackingTest.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/RoutingTest.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/UnresolvedCalls.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/callGraphConfig.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/testConfig.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/testTaintConfig.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/internal/InlineExpectationsTestImpl.qll"
+                      ]
+[2025-10-13 01:55:58] Plumbing command codeql pack packlist completed:
+                      {
+                        "paths" : [
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/CHANGELOG.md",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/Customizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/analysis/DefinitionTracking.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/analysis/IDEContextual.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/analysis/LocalDefinitions.ql",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/analysis/LocalReferences.ql",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/default.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/design.md",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/experimental/cryptography/Concepts.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/experimental/cryptography/CryptoAlgorithmNames.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/experimental/cryptography/CryptoArtifact.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/experimental/cryptography/modules/CryptographyModule.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/experimental/cryptography/modules/stdlib/HashlibModule.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/experimental/cryptography/modules/stdlib/HmacModule.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/experimental/cryptography/utils/CallCfgNodeWithTarget.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/experimental/cryptography/utils/Utils.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/ext/default-threat-models-fixup.model.yml",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/modeling/ModelEditor.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/modeling/Util.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/printAst.ql",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/python.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/qlpack.yml",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/crypto/Crypto.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/dataflow/SSA.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/files/FileSystem.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/ApiGraphs.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/AstExtended.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/AstGenerated.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Class.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Comment.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Comparisons.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Comprehensions.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Concepts.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Constants.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Exprs.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Files.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Flow.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Frameworks.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Function.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/GuardedControlFlow.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Import.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Keywords.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Metrics.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Module.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Operations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Patterns.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/PrintAst.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/SSA.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Scope.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/SelfAttribute.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/SpecialMethods.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Stmts.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/TestUtils.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Unit.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Variables.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/Yaml.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/concepts/CryptoAlgorithms.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/Configuration.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/DataFlow.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/Files.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/Implementation.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/Legacy.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/StateTracking.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/TaintTracking.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/BarrierGuards.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/DataFlow.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/FlowSummary.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/Regexp.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/RemoteFlowSources.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/SensitiveDataSources.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/TaintTracking.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/TypeTracking.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/Attributes.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/Builtins.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/DataFlowDispatch.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/DataFlowImpl.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/DataFlowImplCommon.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/DataFlowImplSpecific.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/DataFlowPrivate.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/DataFlowPublic.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/DataFlowUtil.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/FlowSummaryImpl.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/ImportResolution.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/ImportStar.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/IterableUnpacking.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/LocalSources.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/MatchUnpacking.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/PrintNode.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/TaintTrackingImplSpecific.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/TaintTrackingPrivate.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/TaintTrackingPublic.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/TypeTrackingImpl.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/new/internal/VariableCapture.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/old/Configuration.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/old/DataFlow.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/old/Files.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/old/Implementation.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/old/Legacy.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/old/StateTracking.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dataflow/old/TaintTracking.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dependencies/Dependencies.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dependencies/DependencyKind.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/dependencies/TechInventory.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/essa/Definitions.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/essa/Essa.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/essa/SsaCompute.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/essa/SsaDefinitions.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/filters/GeneratedCode.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/filters/Tests.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Aioch.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Aiofile.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Aiofiles.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Aiohttp.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Aiomysql.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Aiopg.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Aiosqlite.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Airspeed.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Anyio.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Asyncpg.model.yml",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Asyncpg.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/BSon.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Baize.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Bottle.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/CassandraDriver.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Chameleon.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Cherrypy.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Chevron.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/ClickhouseDriver.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Cryptodome.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Cryptography.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Cx_Oracle.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Dill.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Django.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Fabric.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/FastApi.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Flask.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/FlaskAdmin.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/FlaskSqlAlchemy.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Genshi.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Gradio.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Hdbcli.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Httpx.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Idna.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Invoke.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Jinja2.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Jmespath.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Joblib.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/JsonPickle.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Ldap.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Ldap3.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Libtaxii.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Libxml2.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Lxml.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Mako.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/MarkupSafe.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Multidict.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/MySQLdb.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Mysql.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Numpy.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Opml.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Oracledb.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/PEP249.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Pandas.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Paramiko.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Peewee.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Pexpect.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Phoenixdb.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Psycopg.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Psycopg2.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/PyMongo.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/PyMySQL.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Pycurl.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Pydantic.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Pymssql.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Pyodbc.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Pyramid.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Requests.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/RestFramework.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Rsa.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/RuamelYaml.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Sanic.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/ServerLess.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Setuptools.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Simplejson.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/SqlAlchemy.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Starlette.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib.model.yml",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib/Urllib.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib/Urllib2.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Streamlit.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/TRender.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Toml.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Torch.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Tornado.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Twisted.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Ujson.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Urllib3.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Werkzeug.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Xmltodict.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Yaml.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Yarl.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/ModelsAsData.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/ApiGraphModels.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/ApiGraphModelsExtensions.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/ApiGraphModelsSpecific.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/empty.model.yml",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/subclass-capture/ALL.model.yml",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/internal/InstanceTaintStepsHelper.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/internal/PoorMansFunctionResolution.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/internal/SelfRefMixin.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/internal/SubclassFinder.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/internal/Awaited.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/internal/CachedStages.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/libraries/Zope.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/Callables.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/Classes.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/Constants.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/Descriptors.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/Instances.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/Modules.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/ObjectAPI.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/ObjectInternal.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/ObjectModel.md",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/Sequences.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/objects/TObject.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/pointsto/Base.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/pointsto/CallGraph.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/pointsto/Context.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/pointsto/Filters.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/pointsto/Final.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/pointsto/MRO.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/pointsto/Overview.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/pointsto/PointsTo.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/pointsto/PointsToContext.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/regex.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/regexp/RegexTreeView.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/regexp/internal/ParseRegExp.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/regexp/internal/RegExpTracking.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/README.md",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/TaintTracking.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/CleartextLoggingCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/CleartextLoggingQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/CleartextStorageCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/CleartextStorageQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/CodeInjectionCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/CodeInjectionQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/CommandInjectionCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/CommandInjectionQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/CookieInjectionCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/CookieInjectionQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/ExceptionInfo.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/HttpHeaderInjectionCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/HttpHeaderInjectionQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/LdapInjectionCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/LdapInjectionQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/LogInjectionCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/LogInjectionQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/NoSqlInjectionCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/NoSqlInjectionQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/PamAuthorizationCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/PamAuthorizationQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/PathInjectionCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/PathInjectionQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/PolynomialReDoSCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/PolynomialReDoSQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/ReflectedXSSCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/ReflectedXssQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/RegexInjectionCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/RegexInjectionQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/ServerSideRequestForgeryCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/ServerSideRequestForgeryQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/SqlInjectionCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/SqlInjectionQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/StackTraceExposureCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/StackTraceExposureQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/TarSlipCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/TarSlipQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/TemplateInjectionCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/TemplateInjectionQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/UnsafeDeserializationCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/UnsafeDeserializationQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/UnsafeShellCommandConstructionCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/UnsafeShellCommandConstructionQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/UrlRedirectCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/UrlRedirectQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/WeakSensitiveDataHashingCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/WeakSensitiveDataHashingQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/XmlBombCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/XmlBombQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/XpathInjectionCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/XpathInjectionQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/XxeCustomizations.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/dataflow/XxeQuery.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/internal/EncryptionKeySizes.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/security/regexp/HostnameRegex.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/strings.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/templates/PyxlTags.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/templates/Templates.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/Builtins.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/ClassObject.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/Descriptors.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/Exceptions.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/Extensions.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/FunctionObject.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/ImportTime.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/ModuleKind.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/ModuleObject.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/Object.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/Properties.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/types/Version.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/values/StringAttributes.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/xml/XML.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmlecode.python.dbscheme",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmlecode.python.dbscheme.stats",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/site.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/0355ecf0ac589e66467a378e0e9d60f41ee4a757/old.dbscheme",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/0355ecf0ac589e66467a378e0e9d60f41ee4a757/semmlecode.python.dbscheme",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/0355ecf0ac589e66467a378e0e9d60f41ee4a757/upgrade.properties",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/0565f7466437d52e1dc64a3b930926ab2f60cd64/old.dbscheme",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/0565f7466437d52e1dc64a3b930926ab2f60cd64/semmlecode.python.dbscheme",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/0565f7466437d52e1dc64a3b930926ab2f60cd64/upgrade.properties",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/47e552c4357a04c5735355fad818630daee4a5ac/old.dbscheme",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/47e552c4357a04c5735355fad818630daee4a5ac/semmlecode.python.dbscheme",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/47e552c4357a04c5735355fad818630daee4a5ac/upgrade.properties",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/4f1806347d7fafe2f78508da01c01e5aff5f7cbb/old.dbscheme",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/4f1806347d7fafe2f78508da01c01e5aff5f7cbb/semmlecode.python.dbscheme",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/4f1806347d7fafe2f78508da01c01e5aff5f7cbb/upgrade.properties",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/503c0516fba2e5da9570f00eb34ef43025ecb8fb/old.dbscheme",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/503c0516fba2e5da9570f00eb34ef43025ecb8fb/py_stmts.ql",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/503c0516fba2e5da9570f00eb34ef43025ecb8fb/semmlecode.python.dbscheme",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/503c0516fba2e5da9570f00eb34ef43025ecb8fb/upgrade.properties",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/62a30d37a729670a8cc3c67b4dad81f1983865f8/old.dbscheme",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/62a30d37a729670a8cc3c67b4dad81f1983865f8/semmlecode.python.dbscheme",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/62a30d37a729670a8cc3c67b4dad81f1983865f8/upgrade.properties",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/728c6d65e61d808ae276013ebc15abc3a97aaef1/old.dbscheme",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/728c6d65e61d808ae276013ebc15abc3a97aaef1/semmlecode.python.dbscheme",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/728c6d65e61d808ae276013ebc15abc3a97aaef1/upgrade.properties",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/f635b392038a494915307f913657cd3058f9b476/old.dbscheme",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/f635b392038a494915307f913657cd3058f9b476/py_exprs.ql",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/f635b392038a494915307f913657cd3058f9b476/semmlecode.python.dbscheme",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/f635b392038a494915307f913657cd3058f9b476/upgrade.properties",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/ff5327c074ca235c6b2fa4ea9ed29f4c60aa46cb/old.dbscheme",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/ff5327c074ca235c6b2fa4ea9ed29f4c60aa46cb/py_exprs.ql",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/ff5327c074ca235c6b2fa4ea9ed29f4c60aa46cb/py_stmts.ql",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/ff5327c074ca235c6b2fa4ea9ed29f4c60aa46cb/semmlecode.python.dbscheme",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/ff5327c074ca235c6b2fa4ea9ed29f4c60aa46cb/upgrade.properties",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/upgrades/initial/semmlecode.python.dbscheme",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/InlineExpectationsTest.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/InlineExpectationsTestQuery.ql",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/VerifyApiGraphs.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/DataflowQueryTest.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/FlowTest.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/LocalFlowStepTest.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/MaximalFlowTest.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/NormalDataflowTest.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/NormalTaintTrackingTest.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/RoutingTest.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/UnresolvedCalls.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/callGraphConfig.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/testConfig.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/dataflow/testTaintConfig.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/utils/test/internal/InlineExpectationsTestImpl.qll"
+                        ]
+                      }
+[2025-10-13 01:55:58] Plumbing command codeql generate extensible-predicate-metadata completed:
+                      {
+                        "extensible_predicates" : [
+                          {
+                            "name" : "sourceModel",
+                            "parameters" : [
+                              {
+                                "name" : "type",
+                                "type" : "string"
+                              },
+                              {
+                                "name" : "path",
+                                "type" : "string"
+                              },
+                              {
+                                "name" : "kind",
+                                "type" : "string"
+                              }
+                            ],
+                            "has_origin" : true,
+                            "path" : "semmle/python/frameworks/data/internal/ApiGraphModelsExtensions.qll",
+                            "start_line" : 11,
+                            "start_column" : 1,
+                            "end_line" : 13,
+                            "end_column" : 3
+                          },
+                          {
+                            "name" : "sinkModel",
+                            "parameters" : [
+                              {
+                                "name" : "type",
+                                "type" : "string"
+                              },
+                              {
+                                "name" : "path",
+                                "type" : "string"
+                              },
+                              {
+                                "name" : "kind",
+                                "type" : "string"
+                              }
+                            ],
+                            "has_origin" : true,
+                            "path" : "semmle/python/frameworks/data/internal/ApiGraphModelsExtensions.qll",
+                            "start_line" : 19,
+                            "start_column" : 1,
+                            "end_line" : 19,
+                            "end_column" : 102
+                          },
+                          {
+                            "name" : "summaryModel",
+                            "parameters" : [
+                              {
+                                "name" : "type",
+                                "type" : "string"
+                              },
+                              {
+                                "name" : "path",
+                                "type" : "string"
+                              },
+                              {
+                                "name" : "input",
+                                "type" : "string"
+                              },
+                              {
+                                "name" : "output",
+                                "type" : "string"
+                              },
+                              {
+                                "name" : "kind",
+                                "type" : "string"
+                              }
+                            ],
+                            "has_origin" : true,
+                            "path" : "semmle/python/frameworks/data/internal/ApiGraphModelsExtensions.qll",
+                            "start_line" : 29,
+                            "start_column" : 1,
+                            "end_line" : 31,
+                            "end_column" : 3
+                          },
+                          {
+                            "name" : "neutralModel",
+                            "parameters" : [
+                              {
+                                "name" : "type",
+                                "type" : "string"
+                              },
+                              {
+                                "name" : "path",
+                                "type" : "string"
+                              },
+                              {
+                                "name" : "kind",
+                                "type" : "string"
+                              }
+                            ],
+                            "has_origin" : false,
+                            "path" : "semmle/python/frameworks/data/internal/ApiGraphModelsExtensions.qll",
+                            "start_line" : 38,
+                            "start_column" : 1,
+                            "end_line" : 38,
+                            "end_column" : 74
+                          },
+                          {
+                            "name" : "typeModel",
+                            "parameters" : [
+                              {
+                                "name" : "type1",
+                                "type" : "string"
+                              },
+                              {
+                                "name" : "type2",
+                                "type" : "string"
+                              },
+                              {
+                                "name" : "path",
+                                "type" : "string"
+                              }
+                            ],
+                            "has_origin" : false,
+                            "path" : "semmle/python/frameworks/data/internal/ApiGraphModelsExtensions.qll",
+                            "start_line" : 43,
+                            "start_column" : 1,
+                            "end_line" : 43,
+                            "end_column" : 73
+                          },
+                          {
+                            "name" : "typeVariableModel",
+                            "parameters" : [
+                              {
+                                "name" : "name",
+                                "type" : "string"
+                              },
+                              {
+                                "name" : "path",
+                                "type" : "string"
+                              }
+                            ],
+                            "has_origin" : false,
+                            "path" : "semmle/python/frameworks/data/internal/ApiGraphModelsExtensions.qll",
+                            "start_line" : 48,
+                            "start_column" : 1,
+                            "end_line" : 48,
+                            "end_column" : 66
+                          }
+                        ]
+                      }
+[2025-10-13 01:55:58] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:typeModel: 6 tuples.
+[2025-10-13 01:55:58] [PROGRESS] resolve extensions-by-pack> Loading data extensions in /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib.model.yml.
+[2025-10-13 01:55:58] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:sourceModel: 12 tuples.
+[2025-10-13 01:55:58] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:sinkModel: 1 tuples.
+[2025-10-13 01:55:58] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:summaryModel: 66 tuples.
+[2025-10-13 01:55:58] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:neutralModel: 0 tuples.
+[2025-10-13 01:55:58] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:typeModel: 0 tuples.
+[2025-10-13 01:55:58] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:typeVariableModel: 0 tuples.
+[2025-10-13 01:55:58] [PROGRESS] resolve extensions-by-pack> Loading data extensions in /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/empty.model.yml.
+[2025-10-13 01:55:58] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:sourceModel: 0 tuples.
+[2025-10-13 01:55:58] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:sinkModel: 0 tuples.
+[2025-10-13 01:55:58] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:summaryModel: 0 tuples.
+[2025-10-13 01:55:58] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:neutralModel: 0 tuples.
+[2025-10-13 01:55:58] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:typeModel: 0 tuples.
+[2025-10-13 01:55:58] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:typeVariableModel: 0 tuples.
+[2025-10-13 01:55:59] [PROGRESS] resolve extensions-by-pack> Loading data extensions in /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/subclass-capture/ALL.model.yml.
+[2025-10-13 01:55:59] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/python-all:typeModel: 58275 tuples.
+[2025-10-13 01:55:59] [PROGRESS] resolve extensions-by-pack> Loading data extensions in /home/carotinoid/study-codeql/codeql-repo/shared/threat-models/ext/supported-threat-models.model.yml.
+[2025-10-13 01:55:59] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/threat-models:threatModelConfiguration: 1 tuples.
+[2025-10-13 01:55:59] [PROGRESS] resolve extensions-by-pack> Loading data extensions in /home/carotinoid/study-codeql/codeql-repo/shared/threat-models/ext/threat-model-grouping.model.yml.
+[2025-10-13 01:55:59] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/threat-models:threatModelGrouping: 15 tuples.
+[2025-10-13 01:55:59] [PROGRESS] resolve extensions-by-pack> Loading data extensions in /home/carotinoid/study-codeql/codeql-repo/shared/util/ext/default-alert-filter.yml.
+[2025-10-13 01:55:59] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/util:restrictAlertsTo: 0 tuples.
+[2025-10-13 01:55:59] Calling plumbing command: codeql generate extensible-predicate-metadata /home/carotinoid/study-codeql/codeql-repo/shared/util
+[2025-10-13 01:55:59] Calling plumbing command: codeql pack packlist /home/carotinoid/study-codeql/codeql-repo/shared/util --format=json
+[2025-10-13 01:55:59] Calling plumbing command: codeql resolve files --include=**/*.qll --include=**/*.dbscheme --include=**/*.dbscheme.stats --include=**/*.md --include=**/*.qls --include=**/*.qlref --include=**/*.yml --include=**/*.yaml --include=**/upgrade.properties --include=**/*.ql --include=!**/.* --include=!**/qlpack.auth.yml --include=!**/qlconfig.yml --include=!codeql-pack.lock.yml --include=!qlpack.lock.yml --include=!codeql-pack.release.yml --include=!change-notes --include=!**/*.qhelp --include=codeql-pack.yml --include=qlpack.yml --include=LICENSE --include=README.md --include=CHANGELOG.md --include=!**/*.qlx --include=ext/*.yml /home/carotinoid/study-codeql/codeql-repo/shared/util --format=json
+[2025-10-13 01:55:59] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/shared/util...
+[2025-10-13 01:55:59] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/shared/util/ext...
+[2025-10-13 01:55:59] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/shared/util/codeql...
+[2025-10-13 01:55:59] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util...
+[2025-10-13 01:55:59] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/test...
+[2025-10-13 01:55:59] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/suppression...
+[2025-10-13 01:55:59] Plumbing command codeql resolve files completed:
+                      [
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/util/CHANGELOG.md",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/AlertFiltering.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/Boolean.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/DenseRank.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/Either.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/FilePath.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/FileSystem.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/Location.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/Numbers.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/Option.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/ReportStats.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/Strings.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/Unit.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/Void.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/suppression/AlertSuppression.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/test/ExternalLocationPostProcessing.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/test/InlineExpectationsTest.qll",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/util/ext/default-alert-filter.yml",
+                        "/home/carotinoid/study-codeql/codeql-repo/shared/util/qlpack.yml"
+                      ]
+[2025-10-13 01:55:59] Plumbing command codeql pack packlist completed:
+                      {
+                        "paths" : [
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/util/CHANGELOG.md",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/AlertFiltering.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/Boolean.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/DenseRank.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/Either.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/FilePath.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/FileSystem.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/Location.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/Numbers.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/Option.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/ReportStats.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/Strings.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/Unit.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/Void.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/suppression/AlertSuppression.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/test/ExternalLocationPostProcessing.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/util/codeql/util/test/InlineExpectationsTest.qll",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/util/ext/default-alert-filter.yml",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/util/qlpack.yml"
+                        ]
+                      }
+[2025-10-13 01:55:59] Plumbing command codeql generate extensible-predicate-metadata completed:
+                      {
+                        "extensible_predicates" : [
+                          {
+                            "name" : "restrictAlertsTo",
+                            "parameters" : [
+                              {
+                                "name" : "filePath",
+                                "type" : "string"
+                              },
+                              {
+                                "name" : "lineStart",
+                                "type" : "int"
+                              },
+                              {
+                                "name" : "lineEnd",
+                                "type" : "int"
+                              }
+                            ],
+                            "has_origin" : false,
+                            "path" : "codeql/util/AlertFiltering.qll",
+                            "start_line" : 38,
+                            "start_column" : 1,
+                            "end_line" : 38,
+                            "end_column" : 84
+                          },
+                          {
+                            "name" : "restrictAlertsToExactLocation",
+                            "parameters" : [
+                              {
+                                "name" : "filePath",
+                                "type" : "string"
+                              },
+                              {
+                                "name" : "startLine",
+                                "type" : "int"
+                              },
+                              {
+                                "name" : "startColumn",
+                                "type" : "int"
+                              },
+                              {
+                                "name" : "endLine",
+                                "type" : "int"
+                              },
+                              {
+                                "name" : "endColumn",
+                                "type" : "int"
+                              }
+                            ],
+                            "has_origin" : false,
+                            "path" : "codeql/util/AlertFiltering.qll",
+                            "start_line" : 68,
+                            "start_column" : 1,
+                            "end_line" : 70,
+                            "end_column" : 3
+                          }
+                        ]
+                      }
+[2025-10-13 01:55:59] [DETAILS] resolve extensions-by-pack>   Found extension targeting codeql/util:restrictAlertsToExactLocation: 0 tuples.
+[2025-10-13 01:55:59] Plumbing command codeql resolve extensions-by-pack completed:
+                      {
+                        "models" : [ ],
+                        "data" : {
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/src" : [
+                            {
+                              "predicate" : "threatModelConfiguration",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/ext/default-threat-models-fixup.model.yml",
+                              "index" : 0,
+                              "firstRowId" : 0,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=8",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Asyncpg.model.yml",
+                              "index" : 0,
+                              "firstRowId" : 1,
+                              "rowCount" : 5,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=7+1+2+1+2",
+                                "columnNumbers" : "A=9*5"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Asyncpg.model.yml",
+                              "index" : 1,
+                              "firstRowId" : 6,
+                              "rowCount" : 6,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=20+4+1*2+2+1",
+                                "columnNumbers" : "A=9*6"
+                              }
+                            },
+                            {
+                              "predicate" : "sourceModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib.model.yml",
+                              "index" : 0,
+                              "firstRowId" : 12,
+                              "rowCount" : 12,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=6+1*4+2+1+2+1*2+4+2",
+                                "columnNumbers" : "A=9*12"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib.model.yml",
+                              "index" : 1,
+                              "firstRowId" : 24,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=29",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "summaryModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib.model.yml",
+                              "index" : 2,
+                              "firstRowId" : 25,
+                              "rowCount" : 66,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=37+1+2+4+2*2+4+2*3+1+2+1+2+1+2+4+2+4+2*2+3+2*2+3+1+2*4+4+1+4+1+4+1*5+2*4+4+1+2*11+3+2+3+4+1+2*2+1+2",
+                                "columnNumbers" : "A=9*66"
+                              }
+                            },
+                            {
+                              "predicate" : "neutralModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib.model.yml",
+                              "index" : 3,
+                              "firstRowId" : 91,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib.model.yml",
+                              "index" : 4,
+                              "firstRowId" : 91,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "typeVariableModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib.model.yml",
+                              "index" : 5,
+                              "firstRowId" : 91,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "sourceModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/empty.model.yml",
+                              "index" : 0,
+                              "firstRowId" : 91,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/empty.model.yml",
+                              "index" : 1,
+                              "firstRowId" : 91,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "summaryModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/empty.model.yml",
+                              "index" : 2,
+                              "firstRowId" : 91,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "neutralModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/empty.model.yml",
+                              "index" : 3,
+                              "firstRowId" : 91,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/empty.model.yml",
+                              "index" : 4,
+                              "firstRowId" : 91,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "typeVariableModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/empty.model.yml",
+                              "index" : 5,
+                              "firstRowId" : 91,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/subclass-capture/ALL.model.yml",
+                              "index" : 0,
+                              "firstRowId" : 91,
+                              "rowCount" : 58275,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=7+3*58274",
+                                "columnNumbers" : "A=5*58275"
+                              }
+                            },
+                            {
+                              "predicate" : "threatModelConfiguration",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/shared/threat-models/ext/supported-threat-models.model.yml",
+                              "index" : 0,
+                              "firstRowId" : 58366,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=6",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "threatModelGrouping",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/shared/threat-models/ext/threat-model-grouping.model.yml",
+                              "index" : 0,
+                              "firstRowId" : 58367,
+                              "rowCount" : 15,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=8+3+1+3+1*5+3+1+5+1*3",
+                                "columnNumbers" : "A=9*15"
+                              }
+                            },
+                            {
+                              "predicate" : "restrictAlertsTo",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/shared/util/ext/default-alert-filter.yml",
+                              "index" : 0,
+                              "firstRowId" : 58382,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "restrictAlertsToExactLocation",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/shared/util/ext/default-alert-filter.yml",
+                              "index" : 1,
+                              "firstRowId" : 58382,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            }
+                          ]
+                        },
+                        "threatModels" : {
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/src" : {
+                            "extensions" : [
+                              {
+                                "data" : [ ],
+                                "addsTo" : {
+                                  "extensible" : "threatModelConfiguration",
+                                  "checkPresence" : true,
+                                  "packName" : "codeql/threat-models"
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        "extensionPacks" : [ ]
+                      }
+[2025-10-13 01:55:59] Plumbing command codeql resolve extensions completed:
+                      {
+                        "models" : [ ],
+                        "data" : {
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/src" : [
+                            {
+                              "predicate" : "threatModelConfiguration",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/ext/default-threat-models-fixup.model.yml",
+                              "index" : 0,
+                              "firstRowId" : 0,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=8",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Asyncpg.model.yml",
+                              "index" : 0,
+                              "firstRowId" : 1,
+                              "rowCount" : 5,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=7+1+2+1+2",
+                                "columnNumbers" : "A=9*5"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Asyncpg.model.yml",
+                              "index" : 1,
+                              "firstRowId" : 6,
+                              "rowCount" : 6,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=20+4+1*2+2+1",
+                                "columnNumbers" : "A=9*6"
+                              }
+                            },
+                            {
+                              "predicate" : "sourceModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib.model.yml",
+                              "index" : 0,
+                              "firstRowId" : 12,
+                              "rowCount" : 12,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=6+1*4+2+1+2+1*2+4+2",
+                                "columnNumbers" : "A=9*12"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib.model.yml",
+                              "index" : 1,
+                              "firstRowId" : 24,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=29",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "summaryModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib.model.yml",
+                              "index" : 2,
+                              "firstRowId" : 25,
+                              "rowCount" : 66,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A=37+1+2+4+2*2+4+2*3+1+2+1+2+1+2+4+2+4+2*2+3+2*2+3+1+2*4+4+1+4+1+4+1*5+2*4+4+1+2*11+3+2+3+4+1+2*2+1+2",
+                                "columnNumbers" : "A=9*66"
+                              }
+                            },
+                            {
+                              "predicate" : "neutralModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib.model.yml",
+                              "index" : 3,
+                              "firstRowId" : 91,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib.model.yml",
+                              "index" : 4,
+                              "firstRowId" : 91,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "typeVariableModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/Stdlib.model.yml",
+                              "index" : 5,
+                              "firstRowId" : 91,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "sourceModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/empty.model.yml",
+                              "index" : 0,
+                              "firstRowId" : 91,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "sinkModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/empty.model.yml",
+                              "index" : 1,
+                              "firstRowId" : 91,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "summaryModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/empty.model.yml",
+                              "index" : 2,
+                              "firstRowId" : 91,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : true,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "neutralModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/empty.model.yml",
+                              "index" : 3,
+                              "firstRowId" : 91,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/empty.model.yml",
+                              "index" : 4,
+                              "firstRowId" : 91,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "typeVariableModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/empty.model.yml",
+                              "index" : 5,
+                              "firstRowId" : 91,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "typeModel",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmle/python/frameworks/data/internal/subclass-capture/ALL.model.yml",
+                              "index" : 0,
+                              "firstRowId" : 91,
+                              "rowCount" : 58275,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=7+3*58274",
+                                "columnNumbers" : "A=5*58275"
+                              }
+                            },
+                            {
+                              "predicate" : "threatModelConfiguration",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/shared/threat-models/ext/supported-threat-models.model.yml",
+                              "index" : 0,
+                              "firstRowId" : 58366,
+                              "rowCount" : 1,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=6",
+                                "columnNumbers" : "A=9"
+                              }
+                            },
+                            {
+                              "predicate" : "threatModelGrouping",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/shared/threat-models/ext/threat-model-grouping.model.yml",
+                              "index" : 0,
+                              "firstRowId" : 58367,
+                              "rowCount" : 15,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A=8+3+1+3+1*5+3+1+5+1*3",
+                                "columnNumbers" : "A=9*15"
+                              }
+                            },
+                            {
+                              "predicate" : "restrictAlertsTo",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/shared/util/ext/default-alert-filter.yml",
+                              "index" : 0,
+                              "firstRowId" : 58382,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            },
+                            {
+                              "predicate" : "restrictAlertsToExactLocation",
+                              "file" : "/home/carotinoid/study-codeql/codeql-repo/shared/util/ext/default-alert-filter.yml",
+                              "index" : 1,
+                              "firstRowId" : 58382,
+                              "rowCount" : 0,
+                              "predicateHasOrigin" : false,
+                              "locations" : {
+                                "lineNumbers" : "A",
+                                "columnNumbers" : "A"
+                              }
+                            }
+                          ]
+                        },
+                        "threatModels" : {
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/src" : {
+                            "extensions" : [
+                              {
+                                "data" : [ ],
+                                "addsTo" : {
+                                  "extensible" : "threatModelConfiguration",
+                                  "checkPresence" : true,
+                                  "packName" : "codeql/threat-models"
+                                }
+                              }
+                            ]
+                          }
+                        },
+                        "extensionPacks" : [ ]
+                      }
+[2025-10-13 01:55:59] Calling plumbing command: codeql resolve library-path --qlconfig-file=/home/carotinoid/study-codeql/qlconfig.yml --query=/home/carotinoid/study-codeql/codeql-repo/python/ql/src/tt_ifstmt.ql --format=json
+[2025-10-13 01:55:59] [DETAILS] resolve library-path> Resolving query at normalized path /home/carotinoid/study-codeql/codeql-repo/python/ql/src/tt_ifstmt.ql.
+[2025-10-13 01:55:59] [DETAILS] resolve library-path> Found enclosing pack 'codeql/python-queries' at /home/carotinoid/study-codeql/codeql-repo/python/ql/src.
+[2025-10-13 01:55:59] [DETAILS] resolve library-path> Adding compilation cache at /home/carotinoid/.codeql/compile-cache.
+[2025-10-13 01:55:59] [DETAILS] resolve library-path> Resolving library dependencies from /home/carotinoid/study-codeql/codeql-repo/python/ql/src/qlpack.yml.
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/python-queries: not <empty> [1.6.6-dev] {root: codeql/python-queries@1.6.6-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DERIVATION] codeql/python-queries: <empty> [1.6.6-dev] {codeql/python-queries: not <empty> [1.6.6-dev] {root: codeql/python-queries@1.6.6-dev}}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/python-queries: * [*], codeql/python-all: not * [*] {dependency: codeql/python-queries@* [*] requires codeql/python-all@4.0.16-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/python-queries: * [*], codeql/suite-helpers: not * [*] {dependency: codeql/python-queries@* [*] requires codeql/suite-helpers@1.0.32-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DECISION 1] codeql/python-queries: 1.6.6-dev
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DERIVATION] codeql/suite-helpers: * [*] {codeql/python-queries: * [*], codeql/suite-helpers: not * [*] {dependency: codeql/python-queries@* [*] requires codeql/suite-helpers@1.0.32-dev}}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DERIVATION] codeql/python-all: * [*] {codeql/python-queries: * [*], codeql/python-all: not * [*] {dependency: codeql/python-queries@* [*] requires codeql/python-all@4.0.16-dev}}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/concepts: not * [*] {dependency: codeql/python-all@* [*] requires codeql/concepts@0.0.6-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/dataflow: not * [*] {dependency: codeql/python-all@* [*] requires codeql/dataflow@2.0.16-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/mad: not * [*] {dependency: codeql/python-all@* [*] requires codeql/mad@1.0.32-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/regex: not * [*] {dependency: codeql/python-all@* [*] requires codeql/regex@1.0.32-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/threat-models: not * [*] {dependency: codeql/python-all@* [*] requires codeql/threat-models@1.0.32-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/tutorial: not * [*] {dependency: codeql/python-all@* [*] requires codeql/tutorial@1.0.32-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/util: not * [*] {dependency: codeql/python-all@* [*] requires codeql/util@2.0.19-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/xml: not * [*] {dependency: codeql/python-all@* [*] requires codeql/xml@1.0.32-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/python-all: * [*], codeql/yaml: not * [*] {dependency: codeql/python-all@* [*] requires codeql/yaml@1.0.32-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DECISION 2] codeql/python-all: 4.0.16-dev
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DERIVATION] codeql/yaml: * [*] {codeql/python-all: * [*], codeql/yaml: not * [*] {dependency: codeql/python-all@* [*] requires codeql/yaml@1.0.32-dev}}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DERIVATION] codeql/xml: * [*] {codeql/python-all: * [*], codeql/xml: not * [*] {dependency: codeql/python-all@* [*] requires codeql/xml@1.0.32-dev}}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DERIVATION] codeql/util: * [*] {codeql/python-all: * [*], codeql/util: not * [*] {dependency: codeql/python-all@* [*] requires codeql/util@2.0.19-dev}}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DERIVATION] codeql/tutorial: * [*] {codeql/python-all: * [*], codeql/tutorial: not * [*] {dependency: codeql/python-all@* [*] requires codeql/tutorial@1.0.32-dev}}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DERIVATION] codeql/threat-models: * [*] {codeql/python-all: * [*], codeql/threat-models: not * [*] {dependency: codeql/python-all@* [*] requires codeql/threat-models@1.0.32-dev}}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DERIVATION] codeql/regex: * [*] {codeql/python-all: * [*], codeql/regex: not * [*] {dependency: codeql/python-all@* [*] requires codeql/regex@1.0.32-dev}}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DERIVATION] codeql/mad: * [*] {codeql/python-all: * [*], codeql/mad: not * [*] {dependency: codeql/python-all@* [*] requires codeql/mad@1.0.32-dev}}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DERIVATION] codeql/dataflow: * [*] {codeql/python-all: * [*], codeql/dataflow: not * [*] {dependency: codeql/python-all@* [*] requires codeql/dataflow@2.0.16-dev}}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DERIVATION] codeql/concepts: * [*] {codeql/python-all: * [*], codeql/concepts: not * [*] {dependency: codeql/python-all@* [*] requires codeql/concepts@0.0.6-dev}}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/concepts: * [*], codeql/dataflow: not * [*] {dependency: codeql/concepts@* [*] requires codeql/dataflow@2.0.16-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/concepts: * [*], codeql/util: not * [*] {dependency: codeql/concepts@* [*] requires codeql/util@2.0.19-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DECISION 3] codeql/concepts: 0.0.6-dev
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/dataflow: * [*], codeql/controlflow: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/controlflow@2.0.16-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/dataflow: * [*], codeql/ssa: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/ssa@2.0.8-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/dataflow: * [*], codeql/typetracking: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/typetracking@2.0.16-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/dataflow: * [*], codeql/util: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/util@2.0.19-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DECISION 4] codeql/dataflow: 2.0.16-dev
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DERIVATION] codeql/typetracking: * [*] {codeql/dataflow: * [*], codeql/typetracking: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/typetracking@2.0.16-dev}}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DERIVATION] codeql/ssa: * [*] {codeql/dataflow: * [*], codeql/ssa: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/ssa@2.0.8-dev}}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DERIVATION] codeql/controlflow: * [*] {codeql/dataflow: * [*], codeql/controlflow: not * [*] {dependency: codeql/dataflow@* [*] requires codeql/controlflow@2.0.16-dev}}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/controlflow: * [*], codeql/util: not * [*] {dependency: codeql/controlflow@* [*] requires codeql/util@2.0.19-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DECISION 5] codeql/controlflow: 2.0.16-dev
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/mad: * [*], codeql/dataflow: not * [*] {dependency: codeql/mad@* [*] requires codeql/dataflow@2.0.16-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/mad: * [*], codeql/util: not * [*] {dependency: codeql/mad@* [*] requires codeql/util@2.0.19-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DECISION 6] codeql/mad: 1.0.32-dev
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/regex: * [*], codeql/util: not * [*] {dependency: codeql/regex@* [*] requires codeql/util@2.0.19-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DECISION 7] codeql/regex: 1.0.32-dev
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/ssa: * [*], codeql/controlflow: not * [*] {dependency: codeql/ssa@* [*] requires codeql/controlflow@2.0.16-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/ssa: * [*], codeql/util: not * [*] {dependency: codeql/ssa@* [*] requires codeql/util@2.0.19-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DECISION 8] codeql/ssa: 2.0.8-dev
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DECISION 9] codeql/suite-helpers: 1.0.32-dev
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DECISION 10] codeql/threat-models: 1.0.32-dev
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DECISION 11] codeql/tutorial: 1.0.32-dev
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/typetracking: * [*], codeql/util: not * [*] {dependency: codeql/typetracking@* [*] requires codeql/util@2.0.19-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DECISION 12] codeql/typetracking: 2.0.16-dev
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DECISION 13] codeql/util: 2.0.19-dev
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [INCOMPATIBILITY] codeql/xml: * [*], codeql/util: not * [*] {dependency: codeql/xml@* [*] requires codeql/util@2.0.19-dev}
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DECISION 14] codeql/xml: 1.0.32-dev
+[2025-10-13 01:55:59] [SPAMMY] resolve library-path> [DECISION 15] codeql/yaml: 1.0.32-dev
+[2025-10-13 01:55:59] [DETAILS] resolve library-path> QL pack dependencies for /home/carotinoid/study-codeql/codeql-repo/python/ql/src resolved OK.
+[2025-10-13 01:55:59] [DETAILS] resolve library-path> Found dbscheme through QL packs: /home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmlecode.python.dbscheme.
+[2025-10-13 01:55:59] Plumbing command codeql resolve library-path completed:
+                      {
+                        "libraryPath" : [
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/src",
+                          "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/concepts",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/dataflow",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/controlflow",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/mad",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/regex",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/ssa",
+                          "/home/carotinoid/study-codeql/codeql-repo/misc/suite-helpers",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/threat-models",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/tutorial",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/typetracking",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/util",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/xml",
+                          "/home/carotinoid/study-codeql/codeql-repo/shared/yaml"
+                        ],
+                        "dbscheme" : "/home/carotinoid/study-codeql/codeql-repo/python/ql/lib/semmlecode.python.dbscheme",
+                        "compilationCache" : [
+                          "/home/carotinoid/.codeql/compile-cache"
+                        ],
+                        "relativeName" : "codeql/python-queries/tt_ifstmt.ql",
+                        "qlPackName" : "codeql/python-queries"
+                      }
+[2025-10-13 01:55:59] [PROGRESS] execute queries> Compiling query plan for /home/carotinoid/study-codeql/codeql-repo/python/ql/src/tt_ifstmt.ql.
+[2025-10-13 01:55:59] [DETAILS] execute queries> Resolving imports for /home/carotinoid/study-codeql/codeql-repo/python/ql/src/tt_ifstmt.ql.
+[2025-10-13 01:55:59] Resolved file set for /home/carotinoid/study-codeql/codeql-repo/python/ql/src/tt_ifstmt.ql hashes to 9c935663390bd18d561343590d4d3e94.
+[2025-10-13 01:55:59] [DETAILS] execute queries> Checking QL for /home/carotinoid/study-codeql/codeql-repo/python/ql/src/tt_ifstmt.ql.
+[2025-10-13 01:55:59] Stale frontend caches are invalidated based on import graph reachability.
+[2025-10-13 01:55:59] ExternalModuleBindingPass ...
+[2025-10-13 01:55:59] ExternalModuleBindingPass time: 00:00.256
+[2025-10-13 01:55:59] CollectInstantiationsPass ...
+[2025-10-13 01:56:00] CollectInstantiationsPass time: 00:00.102
+[2025-10-13 01:56:00] Ql checks ...
+[2025-10-13 01:56:01] Ql checks time: 00:01.005
+[2025-10-13 01:56:05] [ERROR] execute queries> ERROR: getSymbol() cannot be resolved for type Operations::Boolop (/home/carotinoid/study-codeql/codeql-repo/python/ql/src/tt_ifstmt.ql:82,124-133)
+[2025-10-13 01:56:05] [ERROR] execute queries> ERROR: getSymbol() cannot be resolved for type Operations::Unaryop (/home/carotinoid/study-codeql/codeql-repo/python/ql/src/tt_ifstmt.ql:88,28-37)
+[2025-10-13 01:56:05] Sequence stamp origin is -5993505921339497723
+[2025-10-13 01:56:05] Pausing evaluation to close the cache at sequence stamp o+0
+[2025-10-13 01:56:05] The disk cache is freshly trimmed; leave it be.
+[2025-10-13 01:56:05] Unpausing evaluation
+[2025-10-13 01:56:05] This NaiveBuddyAllocator requested 0 eviction rounds.
+[2025-10-13 01:56:05] Exiting with code 2
