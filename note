@@ -38,3 +38,11 @@ codeql query run $QL_QUERY_DIR/fcall.ql \
 codeql query run $QL_QUERY_DIR/tt_ifstmt.ql \
   --database=./database/multiple-file \
   > results/multiple-file-results.txt
+
+
+
+
+https://github.com/saulpw/visidata
+codeql database create ./database/visidata \
+  --language=python \
+  --source-root=https://github.com/saulpw/visidata

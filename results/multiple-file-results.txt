@@ -22,9 +22,11 @@ Result set: subpaths
 +-----+-----+-----+-----+
 
 Result set: #select
-|             col0              |           source            |             sink              |                                                                                                        col3                                                                                                         |
-+-------------------------------+-----------------------------+-------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+|             col0              |           source            |             sink              |                                                                                                                                                                col3                                                                                                                                                                 |
++-------------------------------+-----------------------------+-------------------------------+-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
 | ControlFlowNode for user_data | ControlFlowNode for input() | ControlFlowNode for user_data | Taint flow from input() to os.system()
+  Line 7 [checker()]  BinaryExpr == IntegerLiteral
+  Line 9 [checker()]  BinaryExpr == IntegerLiteral
+  Line 11 [checker()]  BinaryExpr == IntegerLiteral
   Line 12 [main()] [조건식에 사용됨] Attribute() != StringLiteral
-  Line 14 [main()] [조건: false (else)] len() > IntegerLiteral
-  Line 14 [main()] [조건식에 사용됨] len() > IntegerLiteral |
+  Line 14 [main()] [조건: false (else)] [조건식에 사용됨] len() > IntegerLiteral |
