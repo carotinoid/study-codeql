@@ -23,3 +23,18 @@ rm -rf ./database/youtube-dl
 codeql database create ./database/youtube-dl \
   --language=python \
   --source-root=./project/youtube-dl
+
+
+
+rm -rf ./database/multiple-file
+codeql database create ./database/multiple-file \
+  --language=python \
+  --source-root=./project/multiple-file
+
+codeql query run $QL_QUERY_DIR/fcall.ql \
+  --database=./database/multiple-file \
+  > results/multiple-file-results.txt
+
+codeql query run $QL_QUERY_DIR/tt_ifstmt.ql \
+  --database=./database/multiple-file \
+  > results/multiple-file-results.txt

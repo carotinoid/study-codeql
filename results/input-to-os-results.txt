@@ -1,52 +1,15 @@
-Result set: edges
-|                   a                    |                   b                    |    key     |     val     |
-+----------------------------------------+----------------------------------------+------------+-------------+
-| ControlFlowNode for input()            | ControlFlowNode for user_command       | provenance | Src:MaD:20  |
-| ControlFlowNode for user_command       | ControlFlowNode for user_command       | provenance |             |
-| ControlFlowNode for user_command       | ControlFlowNode for get_user_command() | provenance |             |
-| ControlFlowNode for command            | ControlFlowNode for command            | provenance |             |
-| ControlFlowNode for command            | ControlFlowNode for command            | provenance |             |
-| ControlFlowNode for filtered_command   | ControlFlowNode for filtered_command   | provenance |             |
-| ControlFlowNode for get_user_command() | ControlFlowNode for user_command       | provenance |             |
-| ControlFlowNode for user_command       | ControlFlowNode for user_command       | provenance |             |
-| ControlFlowNode for user_command       | ControlFlowNode for command            | provenance |             |
-| ControlFlowNode for user_command       | ControlFlowNode for filter_command()   | provenance |             |
-| ControlFlowNode for filter_command()   | ControlFlowNode for filtered_command   | provenance |             |
-| ControlFlowNode for filtered_command   | ControlFlowNode for filtered_command   | provenance |             |
-| ControlFlowNode for filtered_command   | ControlFlowNode for filtered_command   | provenance |             |
-
-Result set: nodes
-|                   n                    |     key      |                  val                   |
-+----------------------------------------+--------------+----------------------------------------+
-| ControlFlowNode for input()            | semmle.label | ControlFlowNode for input()            |
-| ControlFlowNode for user_command       | semmle.label | ControlFlowNode for user_command       |
-| ControlFlowNode for user_command       | semmle.label | ControlFlowNode for user_command       |
-| ControlFlowNode for command            | semmle.label | ControlFlowNode for command            |
-| ControlFlowNode for command            | semmle.label | ControlFlowNode for command            |
-| ControlFlowNode for command            | semmle.label | ControlFlowNode for command            |
-| ControlFlowNode for filtered_command   | semmle.label | ControlFlowNode for filtered_command   |
-| ControlFlowNode for get_user_command() | semmle.label | ControlFlowNode for get_user_command() |
-| ControlFlowNode for user_command       | semmle.label | ControlFlowNode for user_command       |
-| ControlFlowNode for user_command       | semmle.label | ControlFlowNode for user_command       |
-| ControlFlowNode for filter_command()   | semmle.label | ControlFlowNode for filter_command()   |
-| ControlFlowNode for filtered_command   | semmle.label | ControlFlowNode for filtered_command   |
-| ControlFlowNode for filtered_command   | semmle.label | ControlFlowNode for filtered_command   |
-| ControlFlowNode for filtered_command   | semmle.label | ControlFlowNode for filtered_command   |
-
-Result set: subpaths
-|               arg                |             par             |             ret             |                 out                  |
-+----------------------------------+-----------------------------+-----------------------------+--------------------------------------+
-| ControlFlowNode for user_command | ControlFlowNode for command | ControlFlowNode for command | ControlFlowNode for filter_command() |
-| ControlFlowNode for user_command | ControlFlowNode for command | ControlFlowNode for command | ControlFlowNode for filter_command() |
-
-Result set: #select
-|                 col0                 |           source            |                 sink                 |                                                                                                                col3                                                                                                                |
-+--------------------------------------+-----------------------------+--------------------------------------+------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
-| ControlFlowNode for filtered_command | ControlFlowNode for input() | ControlFlowNode for filtered_command | Taint flow from input() to os.system()
-  Line 13: [조건: true] Compare [bool] parts
-  
-  Line 15: [조건: true (elif)] len() < IntegerLiteral
-  
-  Line 15: [조건: true] len() < IntegerLiteral
-  
-  Line 23: [조건: true] filtered_command |
+|                                col0                                |         c          |          col2           |
++--------------------------------------------------------------------+--------------------+-------------------------+
+| /home/carotinoid/study-codeql/project/input-to-os/files/main.py:5  | input()            | This is a function call |
+| /home/carotinoid/study-codeql/project/input-to-os/files/main.py:11 | Attribute()        | This is a function call |
+| /home/carotinoid/study-codeql/project/input-to-os/files/main.py:11 | Attribute()        | This is a function call |
+| /home/carotinoid/study-codeql/project/input-to-os/files/main.py:14 | len()              | This is a function call |
+| /home/carotinoid/study-codeql/project/input-to-os/files/main.py:14 | Attribute()        | This is a function call |
+| /home/carotinoid/study-codeql/project/input-to-os/files/main.py:17 | print()            | This is a function call |
+| /home/carotinoid/study-codeql/project/input-to-os/files/main.py:22 | print()            | This is a function call |
+| /home/carotinoid/study-codeql/project/input-to-os/files/main.py:23 | Attribute()        | This is a function call |
+| /home/carotinoid/study-codeql/project/input-to-os/files/main.py:25 | print()            | This is a function call |
+| /home/carotinoid/study-codeql/project/input-to-os/files/main.py:28 | get_user_command() | This is a function call |
+| /home/carotinoid/study-codeql/project/input-to-os/files/main.py:29 | filter_command()   | This is a function call |
+| /home/carotinoid/study-codeql/project/input-to-os/files/main.py:30 | execute_command()  | This is a function call |
+| /home/carotinoid/study-codeql/project/input-to-os/files/main.py:33 | main()             | This is a function call |

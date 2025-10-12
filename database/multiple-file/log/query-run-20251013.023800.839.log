@@ -1,0 +1,11 @@
+[2025-10-13 02:38:00] This is codeql query run /home/carotinoid/study-codeql/codeql-repo/python/ql/src/tt_ifstmt.ql --database=./database/multiple-file
+[2025-10-13 02:38:00] Log file was started late.
+[2025-10-13 02:38:00] Calling plumbing command: codeql resolve ram --dataset=/home/carotinoid/study-codeql/database/multiple-file/db-python --format=json
+[2025-10-13 02:38:00] [PROGRESS] resolve ram> Stringpool size measured as 2154906
+[2025-10-13 02:38:00] Plumbing command codeql resolve ram completed:
+                      [
+                        "-J-Xmx3351M",
+                        "--off-heap-ram=3815"
+                      ]
+[2025-10-13 02:38:00] Chaining via /tmp/codeql.iR8OQNnw to plumbing: execute queries -J-Xmx3351M --off-heap-ram=3815 --verbosity=progress --logdir=/home/carotinoid/study-codeql/database/multiple-file/log --evaluator-log-level=5 --warnings=show --qlconfig-file=/home/carotinoid/study-codeql/qlconfig.yml --dynamic-join-order-mode=none -- /home/carotinoid/study-codeql/database/multiple-file/db-python path:/home/carotinoid/study-codeql/codeql-repo/python/ql/src/tt_ifstmt.ql
+[2025-10-13 02:38:00] Exiting with code 70

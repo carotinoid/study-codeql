@@ -1,0 +1,12 @@
+---
+sourceLocationPrefix: /home/carotinoid/study-codeql/project/multiple-file
+baselineLinesOfCode: 33
+unicodeNewlines: false
+columnKind: utf32
+primaryLanguage: python
+creationMetadata:
+  cliVersion: 2.23.1
+  creationTime: 2025-10-12T17:28:53.308927635Z
+overlayBaseDatabase: false
+overlayDatabase: false
+finalised: true

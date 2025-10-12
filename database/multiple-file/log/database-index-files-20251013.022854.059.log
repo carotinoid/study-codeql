@@ -1,0 +1,10 @@
+[2025-10-13 02:28:54] This is codeql database index-files --include-extension=.yaml --include-extension=.yml --size-limit=5m --language yaml -- /home/carotinoid/study-codeql/database/multiple-file
+[2025-10-13 02:28:54] Log file was started late.
+[2025-10-13 02:28:54] Using index-files script /home/carotinoid/study-codeql/codeql/yaml/tools/index-files.sh.
+[2025-10-13 02:28:54] [PROGRESS] database index-files> Scanning for files in /home/carotinoid/study-codeql/project/multiple-file...
+[2025-10-13 02:28:54] Calling plumbing command: codeql resolve files --include-extension=.yaml --include-extension=.yml --size-limit=5m /home/carotinoid/study-codeql/project/multiple-file --format=json
+[2025-10-13 02:28:54] [PROGRESS] resolve files> Scanning /home/carotinoid/study-codeql/project/multiple-file...
+[2025-10-13 02:28:54] Plumbing command codeql resolve files completed:
+                      [ ]
+[2025-10-13 02:28:54] [DETAILS] database index-files> Found 0 files.
+[2025-10-13 02:28:54] Terminating normally.

@@ -1,0 +1,30 @@
+Result set: edges
+|                a                |                b                |    key     |     val     |
++---------------------------------+---------------------------------+------------+-------------+
+| ControlFlowNode for input()     | ControlFlowNode for data        | provenance | Src:MaD:20  |
+| ControlFlowNode for data        | ControlFlowNode for data        | provenance |             |
+| ControlFlowNode for data        | ControlFlowNode for Attribute() | provenance |             |
+| ControlFlowNode for Attribute() | ControlFlowNode for user_data   | provenance |             |
+| ControlFlowNode for user_data   | ControlFlowNode for user_data   | provenance |             |
+
+Result set: nodes
+|                n                |     key      |               val               |
++---------------------------------+--------------+---------------------------------+
+| ControlFlowNode for input()     | semmle.label | ControlFlowNode for input()     |
+| ControlFlowNode for data        | semmle.label | ControlFlowNode for data        |
+| ControlFlowNode for data        | semmle.label | ControlFlowNode for data        |
+| ControlFlowNode for Attribute() | semmle.label | ControlFlowNode for Attribute() |
+| ControlFlowNode for user_data   | semmle.label | ControlFlowNode for user_data   |
+| ControlFlowNode for user_data   | semmle.label | ControlFlowNode for user_data   |
+
+Result set: subpaths
+| arg | par | ret | out |
++-----+-----+-----+-----+
+
+Result set: #select
+|             col0              |           source            |             sink              |                                                                                                        col3                                                                                                         |
++-------------------------------+-----------------------------+-------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| ControlFlowNode for user_data | ControlFlowNode for input() | ControlFlowNode for user_data | Taint flow from input() to os.system()
+  Line 12 [main()] [조건식에 사용됨] Attribute() != StringLiteral
+  Line 14 [main()] [조건: false (else)] len() > IntegerLiteral
+  Line 14 [main()] [조건식에 사용됨] len() > IntegerLiteral |
